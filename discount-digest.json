@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:23:44.870282+00:00",
+  "generatedAt": "2026-11-30T19:53:48.284028+00:00",
   "items": [
     {
       "id": "673545",
@@ -1562,6 +1562,17 @@
       "saleStart": "2026/11/23",
       "saleEnd": "2026/12/13",
       "imageVersion": 1795462097833
+    },
+    {
+      "id": "690319",
+      "name": "ZESPRI 골드키위1.7KG 원산지 : 국내산",
+      "store": "COSTCO",
+      "normalPrice": 24990,
+      "discountAmount": -3000,
+      "finalPrice": 21990,
+      "saleStart": "2026/11/26",
+      "saleEnd": "2026/12/06",
+      "imageVersion": 1796068020667
     },
     {
       "id": "692198",
