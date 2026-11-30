@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:53:48.284028+00:00",
+  "generatedAt": "2026-11-30T20:23:52.015307+00:00",
   "items": [
     {
       "id": "673545",
@@ -1432,6 +1432,17 @@
       "imageVersion": 1791806760731
     },
     {
+      "id": "2057139",
+      "name": "ROKA 고다치즈비스킷 600G",
+      "store": "COSTCO",
+      "normalPrice": 17990,
+      "discountAmount": -3000,
+      "finalPrice": 14990,
+      "saleStart": "2026/11/28",
+      "saleEnd": "2026/12/13",
+      "imageVersion": 1796069859797
+    },
+    {
       "id": "692933",
       "name": "크리스마스 장식 진저브레드 패밀리 3개 / 1세트",
       "store": "COSTCO",
@@ -1518,6 +1529,17 @@
       "saleStart": "2026/11/19",
       "saleEnd": "2026/12/06",
       "imageVersion": 1795462070328
+    },
+    {
+      "id": "615835",
+      "name": "호박파이 PUMPKIN PIE",
+      "store": "COSTCO",
+      "normalPrice": 14990,
+      "discountAmount": -5000,
+      "finalPrice": 9990,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2026/12/06",
+      "imageVersion": 1796069747867
     },
     {
       "id": "664404",
@@ -1608,6 +1630,17 @@
       "imageVersion": 1795462135740
     },
     {
+      "id": "686811",
+      "name": "머거본 커피 땅콩 1600G / 40G X 40",
+      "store": "COSTCO",
+      "normalPrice": 12990,
+      "discountAmount": -2500,
+      "finalPrice": 10490,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2026/12/06",
+      "imageVersion": 1796069668624
+    },
+    {
       "id": "617030",
       "name": "NATURAL CORE 천연 오리가슴살 700G (100G X 7EA)",
       "store": "COSTCO",
@@ -1639,6 +1672,17 @@
       "saleStart": "2026/11/17",
       "saleEnd": "2026/12/13",
       "imageVersion": 1795462178662
+    },
+    {
+      "id": "692282",
+      "name": "베이비 브로콜리 (680G) 원산지 : 국내산",
+      "store": "COSTCO",
+      "normalPrice": 11990,
+      "discountAmount": -2000,
+      "finalPrice": 9990,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2026/12/06",
+      "imageVersion": 1796069688373
     },
     {
       "id": "662382",
@@ -1705,6 +1749,17 @@
       "saleStart": "2026/11/23",
       "saleEnd": "2026/12/06",
       "imageVersion": 1791813596994
+    },
+    {
+      "id": "1182691",
+      "name": "KIRKLAND SIGNATURE 헤이즐넛 스프레드 1KG X 2",
+      "store": "COSTCO",
+      "normalPrice": 19990,
+      "discountAmount": -4000,
+      "finalPrice": 15990,
+      "saleStart": "2026/11/24",
+      "saleEnd": "2026/12/06",
+      "imageVersion": 1796069842205
     },
     {
       "id": "692489",
@@ -1795,6 +1850,17 @@
       "imageVersion": 1795462239620
     },
     {
+      "id": "617025",
+      "name": "KENJI 파 크래커 630G / 15G X 42",
+      "store": "COSTCO",
+      "normalPrice": 10990,
+      "discountAmount": -2000,
+      "finalPrice": 8990,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2026/12/06",
+      "imageVersion": 1796069882179
+    },
+    {
       "id": "693258",
       "name": "컬럼비아 키즈푸퍼다운재킷 130,140,155,165",
       "store": "COSTCO",
@@ -1837,6 +1903,17 @@
       "saleStart": "2026/11/30",
       "saleEnd": "2026/12/13",
       "imageVersion": 1786180503332
+    },
+    {
+      "id": "399544",
+      "name": "WAFFLEMEISTER 벨기에 와플 90G X 28",
+      "store": "COSTCO",
+      "normalPrice": 29990,
+      "discountAmount": -6000,
+      "finalPrice": 23990,
+      "saleStart": "2026/11/26",
+      "saleEnd": "2026/12/06",
+      "imageVersion": 1796069886124
     },
     {
       "id": "692436",
