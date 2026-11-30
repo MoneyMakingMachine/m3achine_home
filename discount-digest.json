@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:38:41.438004+00:00",
+  "generatedAt": "2026-11-30T19:23:44.870282+00:00",
   "items": [
     {
       "id": "673545",
@@ -1243,6 +1243,17 @@
       "saleStart": "2026/11/23",
       "saleEnd": "2026/12/20",
       "imageVersion": 1796038461636
+    },
+    {
+      "id": "690422",
+      "name": "대봉감 4KG 원산지:국내산",
+      "store": "COSTCO",
+      "normalPrice": 16990,
+      "discountAmount": -2400,
+      "finalPrice": 14590,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2026/12/06",
+      "imageVersion": 1796066155470
     },
     {
       "id": "692013",
