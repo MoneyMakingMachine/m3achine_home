@@ -1,17 +1,6 @@
 {
-  "generatedAt": "2026-11-30T20:23:52.015307+00:00",
+  "generatedAt": "2026-12-01T11:08:55.253641+00:00",
   "items": [
-    {
-      "id": "673545",
-      "name": "몽키솔더 700ML",
-      "store": "COSTCO",
-      "normalPrice": 49790,
-      "discountAmount": -10000,
-      "finalPrice": 39790,
-      "saleStart": "2026/10/26",
-      "saleEnd": "2026/11/30",
-      "imageVersion": 1785504735860
-    },
     {
       "id": "696933",
       "name": "라프로익 오크셀렉트 700ML",
@@ -330,17 +319,6 @@
       "saleStart": "2026/11/27",
       "saleEnd": "2026/12/06",
       "imageVersion": 1786436321892
-    },
-    {
-      "id": "663486",
-      "name": "리스토란테 모짜렐라 피자 2,130G (355G X 6)",
-      "store": "COSTCO",
-      "normalPrice": 29990,
-      "discountAmount": -4500,
-      "finalPrice": 25490,
-      "saleStart": "2026/11/21",
-      "saleEnd": "2026/11/30",
-      "imageVersion": 1786181789824
     },
     {
       "id": "672904",
@@ -1443,6 +1421,17 @@
       "imageVersion": 1796069859797
     },
     {
+      "id": "697568",
+      "name": "BALANCE GROW 청귤캐모마일티 230ML X 10",
+      "store": "COSTCO",
+      "normalPrice": 8990,
+      "discountAmount": -1800,
+      "finalPrice": 7190,
+      "saleStart": "2026/11/23",
+      "saleEnd": "2026/12/06",
+      "imageVersion": 1796122734675
+    },
+    {
       "id": "692933",
       "name": "크리스마스 장식 진저브레드 패밀리 3개 / 1세트",
       "store": "COSTCO",
@@ -1452,6 +1441,17 @@
       "saleStart": "2026/11/24",
       "saleEnd": "2026/12/06",
       "imageVersion": 1793105529858
+    },
+    {
+      "id": "697556",
+      "name": "MEITO 로얄 밀크티 400G",
+      "store": "COSTCO",
+      "normalPrice": 10990,
+      "discountAmount": -1000,
+      "finalPrice": 9990,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2026/12/06",
+      "imageVersion": 1796122824800
     },
     {
       "id": "666360",
@@ -1927,6 +1927,17 @@
       "imageVersion": 1795462263641
     },
     {
+      "id": "664780",
+      "name": "C-WEED 구운김밥김 33G X 7 / 105매",
+      "store": "COSTCO",
+      "normalPrice": 17990,
+      "discountAmount": -2700,
+      "finalPrice": 15290,
+      "saleStart": "2026/11/27",
+      "saleEnd": "2026/12/06",
+      "imageVersion": 1796122613696
+    },
+    {
       "id": "631244",
       "name": "트레비 탄산수 레몬향 300ML X 30팩",
       "store": "COSTCO",
@@ -1980,6 +1991,17 @@
       "saleStart": "2026/11/19",
       "saleEnd": "2026/12/13",
       "imageVersion": 1795462302076
+    },
+    {
+      "id": "673276",
+      "name": "TROLLI 크리스마스캘린더 908.4G",
+      "store": "COSTCO",
+      "normalPrice": 21990,
+      "discountAmount": -3000,
+      "finalPrice": 18990,
+      "saleStart": "2026/11/25",
+      "saleEnd": "2026/12/06",
+      "imageVersion": 1796122561548
     },
     {
       "id": "682052",
@@ -2081,6 +2103,17 @@
       "imageVersion": 1795462345595
     },
     {
+      "id": "685853",
+      "name": "IPPUDO 하카타 라멘 120G X 4 + 128G X 4",
+      "store": "COSTCO",
+      "normalPrice": 14990,
+      "discountAmount": -3000,
+      "finalPrice": 11990,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2026/12/06",
+      "imageVersion": 1796122576200
+    },
+    {
       "id": "699977",
       "name": "JACK NICKLAUS 자동 벨트 FREE SIZE",
       "store": "COSTCO",
@@ -2092,15 +2125,15 @@
       "imageVersion": 1794913886399
     },
     {
-      "id": "663905",
-      "name": "BACARDI 슈페리에 럼 1L /푸에르토리코",
+      "id": "699177",
+      "name": "햇반 동지팥죽 420G X 5",
       "store": "COSTCO",
-      "normalPrice": 27390,
-      "discountAmount": -7400,
-      "finalPrice": 19990,
-      "saleStart": "2026/10/26",
-      "saleEnd": "2026/11/30",
-      "imageVersion": 1793708278116
+      "normalPrice": 10990,
+      "discountAmount": -1000,
+      "finalPrice": 9990,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2026/12/06",
+      "imageVersion": 1796122606645
     },
     {
       "id": "663776",
@@ -2158,6 +2191,17 @@
       "imageVersion": 1790600174521
     },
     {
+      "id": "667540",
+      "name": "소스락 한우 사골육수 3G X 80",
+      "store": "COSTCO",
+      "normalPrice": 14490,
+      "discountAmount": -2900,
+      "finalPrice": 11590,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2026/12/13",
+      "imageVersion": 1796122619913
+    },
+    {
       "id": "678782",
       "name": "산토리위스키 가쿠빈 700ML",
       "store": "COSTCO",
@@ -2189,6 +2233,17 @@
       "saleStart": "2026/11/30",
       "saleEnd": "2026/12/20",
       "imageVersion": 1793104643980
+    },
+    {
+      "id": "694260",
+      "name": "폰티 화이트발사믹 1L",
+      "store": "COSTCO",
+      "normalPrice": 8990,
+      "discountAmount": -1700,
+      "finalPrice": 7290,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2026/12/13",
+      "imageVersion": 1796122639464
     },
     {
       "id": "2010518",
@@ -2244,6 +2299,17 @@
       "saleStart": "2026/11/30",
       "saleEnd": "2026/12/20",
       "imageVersion": 1786169748037
+    },
+    {
+      "id": "698162",
+      "name": "DEAMICO 양꼬치시즈닝 550G",
+      "store": "COSTCO",
+      "normalPrice": 9990,
+      "discountAmount": -2000,
+      "finalPrice": 7990,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2026/12/06",
+      "imageVersion": 1796122667406
     },
     {
       "id": "694668",
@@ -2312,6 +2378,17 @@
       "imageVersion": 1785765886183
     },
     {
+      "id": "1236325",
+      "name": "KIRKLAND SIGNATURE 엑스트라버진올리브유 1L (테라 디 바리)",
+      "store": "COSTCO",
+      "normalPrice": 18990,
+      "discountAmount": -3000,
+      "finalPrice": 15990,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2026/12/10",
+      "imageVersion": 1796122681367
+    },
+    {
       "id": "661322",
       "name": "32 DEGREES 성인 라운지 바지 M,L,XL ASIAN SIZE",
       "store": "COSTCO",
@@ -2321,6 +2398,17 @@
       "saleStart": "2026/11/18",
       "saleEnd": "2026/12/13",
       "imageVersion": 1795462569252
+    },
+    {
+      "id": "603621",
+      "name": "ZANETTI 마스카르포네 250GX3원산지이탈리아",
+      "store": "COSTCO",
+      "normalPrice": 14990,
+      "discountAmount": -3000,
+      "finalPrice": 11990,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2026/12/03",
+      "imageVersion": 1796122863006
     },
     {
       "id": "681960",
@@ -2345,6 +2433,17 @@
       "imageVersion": 1786300361977
     },
     {
+      "id": "699185",
+      "name": "VOLTAN 염소치즈 & 어니언 라비올리 425G X 2",
+      "store": "COSTCO",
+      "normalPrice": 19990,
+      "discountAmount": -4000,
+      "finalPrice": 15990,
+      "saleStart": "2026/11/24",
+      "saleEnd": "2026/12/06",
+      "imageVersion": 1796122867536
+    },
+    {
       "id": "531601",
       "name": "JACK DANIEL'S 테네시 위스키 1L",
       "store": "COSTCO",
@@ -2354,6 +2453,17 @@
       "saleStart": "2026/11/09",
       "saleEnd": "2026/12/06",
       "imageVersion": 1786300361977
+    },
+    {
+      "id": "601989",
+      "name": "YANTAIGUNIANG 연태고량주 250ML X 2병",
+      "store": "COSTCO",
+      "normalPrice": 14990,
+      "discountAmount": -2500,
+      "finalPrice": 12490,
+      "saleStart": "2026/11/27",
+      "saleEnd": "2026/12/20",
+      "imageVersion": 1796123010011
     },
     {
       "id": "569539",
@@ -2378,26 +2488,15 @@
       "imageVersion": 1794915026589
     },
     {
-      "id": "595085",
-      "name": "BOMBAY SAPPHIRE 런던 드라이 진 1L",
+      "id": "691936",
+      "name": "GREISINGER치즈프랑크 WITH베이컨 300GX2원산지AUSTRIA",
       "store": "COSTCO",
-      "normalPrice": 39990,
-      "discountAmount": -8000,
-      "finalPrice": 31990,
-      "saleStart": "2026/10/26",
-      "saleEnd": "2026/11/30",
-      "imageVersion": 1786300361977
-    },
-    {
-      "id": "584857",
-      "name": "HEINEKEN 캔맥주 500ML X 8캔",
-      "store": "COSTCO",
-      "normalPrice": 15990,
-      "discountAmount": -3300,
-      "finalPrice": 12690,
-      "saleStart": "2026/10/28",
-      "saleEnd": "2026/11/30",
-      "imageVersion": 1786300361977
+      "normalPrice": 10990,
+      "discountAmount": -2200,
+      "finalPrice": 8790,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2026/12/06",
+      "imageVersion": 1796122956117
     },
     {
       "id": "586503",
@@ -2466,6 +2565,17 @@
       "imageVersion": 1795462702702
     },
     {
+      "id": "55652",
+      "name": "FRATELLI BERETTA 롤앤고 85GX6 원산지 미국",
+      "store": "COSTCO",
+      "normalPrice": 19990,
+      "discountAmount": -4000,
+      "finalPrice": 15990,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2026/12/13",
+      "imageVersion": 1796122971626
+    },
+    {
       "id": "610902",
       "name": "동원 7겹 돈까스 1,040G",
       "store": "COSTCO",
@@ -2497,6 +2607,17 @@
       "saleStart": "2026/11/23",
       "saleEnd": "2026/12/06",
       "imageVersion": 1786300361977
+    },
+    {
+      "id": "699855",
+      "name": "소바바 뿌리즐링순살치킨 1KG",
+      "store": "COSTCO",
+      "normalPrice": 18990,
+      "discountAmount": -3000,
+      "finalPrice": 15990,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2026/12/06",
+      "imageVersion": 1796122974720
     },
     {
       "id": "614046",
@@ -2576,15 +2697,26 @@
       "imageVersion": 1786300361977
     },
     {
-      "id": "633905",
-      "name": "BACARDI 슈페리에 럼 1L /푸에르토리코",
+      "id": "692096",
+      "name": "CODES COMBINE 여성 플리스스웨트 S,M,L ASIAN SIZE",
       "store": "COSTCO",
-      "normalPrice": 27390,
-      "discountAmount": -7400,
-      "finalPrice": 19990,
-      "saleStart": "2026/10/26",
-      "saleEnd": "2026/11/30",
-      "imageVersion": 1786300361977
+      "normalPrice": 22990,
+      "discountAmount": -5000,
+      "finalPrice": 17990,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2026/12/27",
+      "imageVersion": 1796123001515
+    },
+    {
+      "id": "692144",
+      "name": "JUICY COUTURE 여성 다운 베스트 S/M,M/L ASIAN SIZE",
+      "store": "COSTCO",
+      "normalPrice": 66900,
+      "discountAmount": -14000,
+      "finalPrice": 52900,
+      "saleStart": "2026/11/25",
+      "saleEnd": "2026/12/27",
+      "imageVersion": 1796123004462
     },
     {
       "id": "636033",
@@ -2609,6 +2741,17 @@
       "imageVersion": 1786300361977
     },
     {
+      "id": "539966",
+      "name": "켄달잭슨 까베르네 쇼비뇽 750ML",
+      "store": "COSTCO",
+      "normalPrice": 37990,
+      "discountAmount": -6000,
+      "finalPrice": 31990,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1796123025565
+    },
+    {
       "id": "641078",
       "name": "비비고 사골곰탕 진 500G X 12",
       "store": "COSTCO",
@@ -2618,6 +2761,17 @@
       "saleStart": "2026/11/30",
       "saleEnd": "2026/12/06",
       "imageVersion": 1786300361977
+    },
+    {
+      "id": "694822",
+      "name": "폰 불 리슬링 트로켄 750ML",
+      "store": "COSTCO",
+      "normalPrice": 29990,
+      "discountAmount": -10000,
+      "finalPrice": 19990,
+      "saleStart": "2026/11/24",
+      "saleEnd": "2026/12/20",
+      "imageVersion": 1796123036886
     },
     {
       "id": "694591",
@@ -2653,6 +2807,17 @@
       "imageVersion": 1786300361977
     },
     {
+      "id": "696093",
+      "name": "ODDANGLE 오드앵글 가습기 13.5L CT-H13617X",
+      "store": "COSTCO",
+      "normalPrice": 99990,
+      "discountAmount": -20000,
+      "finalPrice": 79990,
+      "saleStart": "2026/11/28",
+      "saleEnd": "2026/12/13",
+      "imageVersion": 1796123046904
+    },
+    {
       "id": "1806207",
       "name": "ARTIKA LED 조명 씰링팬",
       "store": "COSTCO",
@@ -2686,6 +2851,17 @@
       "imageVersion": 1795463319830
     },
     {
+      "id": "695516",
+      "name": "미국산 냉동 돼지 찜갈비 3.0KG",
+      "store": "COSTCO",
+      "normalPrice": 36990,
+      "discountAmount": -7500,
+      "finalPrice": 29490,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2026/12/06",
+      "imageVersion": 1796123053728
+    },
+    {
       "id": "667248",
       "name": "SEALY 매디슨6 펌 Q SIZE: 150 X 200CM",
       "store": "COSTCO",
@@ -2717,6 +2893,17 @@
       "saleStart": "2026/11/30",
       "saleEnd": "2026/12/06",
       "imageVersion": 1786300361977
+    },
+    {
+      "id": "705148",
+      "name": "SWEETORY 스탬프 캔디 1,216G / 80봉",
+      "store": "COSTCO",
+      "normalPrice": 13490,
+      "discountAmount": -2500,
+      "finalPrice": 10990,
+      "saleStart": "2026/11/28",
+      "saleEnd": "2026/12/13",
+      "imageVersion": 1796123060279
     },
     {
       "id": "690122",
@@ -4036,17 +4223,6 @@
       "finalPrice": 12990,
       "saleStart": "2026/11/30",
       "saleEnd": "2026/12/06",
-      "imageVersion": 1786300361977
-    },
-    {
-      "id": "673723",
-      "name": "BIBIGO 비비고 통새우만두 200G X 4 (800G)",
-      "store": "COSTCO",
-      "normalPrice": 17790,
-      "discountAmount": -3800,
-      "finalPrice": 13990,
-      "saleStart": "2026/11/25",
-      "saleEnd": "2026/11/30",
       "imageVersion": 1786300361977
     },
     {
@@ -5478,17 +5654,6 @@
       "saleStart": "2026/11/30",
       "saleEnd": "2026/12/06",
       "imageVersion": 1795473463635
-    },
-    {
-      "id": "609423",
-      "name": "BIBIGO 수제만둣집 든든한섬만두 1408G",
-      "store": "COSTCO",
-      "normalPrice": 14990,
-      "discountAmount": -4000,
-      "finalPrice": 10990,
-      "saleStart": "2026/11/25",
-      "saleEnd": "2026/11/30",
-      "imageVersion": 1786300361977
     },
     {
       "id": "679332",
