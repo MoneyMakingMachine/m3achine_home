@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T20:09:04.714769+00:00",
+  "generatedAt": "2026-12-07T20:54:07.469250+00:00",
   "items": [
     {
       "id": "674000",
@@ -750,6 +750,28 @@
       "imageVersion": 1785763314287
     },
     {
+      "id": "673779",
+      "name": "박홍근홈패션 자수 극세사 차렵 퀸사이즈/180X210CM",
+      "store": "COSTCO",
+      "normalPrice": 79900,
+      "discountAmount": -16000,
+      "finalPrice": 63900,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/20",
+      "imageVersion": 1796676624185
+    },
+    {
+      "id": "692501",
+      "name": "NEPA 여성 다운베스트 S,M,L,XL ASIAN SIZE",
+      "store": "COSTCO",
+      "normalPrice": 79900,
+      "discountAmount": -16000,
+      "finalPrice": 63900,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/27",
+      "imageVersion": 1796676735176
+    },
+    {
       "id": "697410",
       "name": "SPEEDRACK 다용도 철제 선반 60 X 40 X 90CM",
       "store": "COSTCO",
@@ -816,6 +838,17 @@
       "imageVersion": 1788352229707
     },
     {
+      "id": "696133",
+      "name": "LUNAROVER 여행가방 51CM (20)",
+      "store": "COSTCO",
+      "normalPrice": 99990,
+      "discountAmount": -20000,
+      "finalPrice": 79990,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/20",
+      "imageVersion": 1796676638638
+    },
+    {
       "id": "610959",
       "name": "상하치즈 더블업체다슬라이스 1,440G (240G X 6팩)",
       "store": "COSTCO",
@@ -847,6 +880,17 @@
       "saleStart": "2026/11/30",
       "saleEnd": "2026/12/20",
       "imageVersion": 1796037937044
+    },
+    {
+      "id": "662698",
+      "name": "MILLET 남성 본딩 바지 80 - 96 ASIAN SIZE",
+      "store": "COSTCO",
+      "normalPrice": 42990,
+      "discountAmount": -9000,
+      "finalPrice": 33990,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/27",
+      "imageVersion": 1796676774620
     },
     {
       "id": "635945",
@@ -893,6 +937,17 @@
       "imageVersion": 1786300361977
     },
     {
+      "id": "693959",
+      "name": "썸니아 착번 극세사 이불 싱글사이즈/160X210CM",
+      "store": "COSTCO",
+      "normalPrice": 54990,
+      "discountAmount": -11000,
+      "finalPrice": 43990,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/20",
+      "imageVersion": 1796676648683
+    },
+    {
       "id": "690173",
       "name": "VENDICT 벤딕트 세이프링크 QR 주차번호판 메탈",
       "store": "COSTCO",
@@ -915,6 +970,17 @@
       "imageVersion": 1796037981372
     },
     {
+      "id": "695013",
+      "name": "KENNETH COLE 나일론 플리스바지 30,32,34,36 ASIAN SIZE",
+      "store": "COSTCO",
+      "normalPrice": 32990,
+      "discountAmount": -7000,
+      "finalPrice": 25990,
+      "saleStart": "2026/12/03",
+      "saleEnd": "2026/12/20",
+      "imageVersion": 1796676784435
+    },
+    {
       "id": "607460",
       "name": "C-WEED 해초샐러드 1KG 원산지국내산",
       "store": "COSTCO",
@@ -926,6 +992,17 @@
       "imageVersion": 1789533638900
     },
     {
+      "id": "692703",
+      "name": "GUESS 남성 파자마 세트 M - XXL ASIAN SIZE",
+      "store": "COSTCO",
+      "normalPrice": 28990,
+      "discountAmount": -6000,
+      "finalPrice": 22990,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/27",
+      "imageVersion": 1796676792059
+    },
+    {
       "id": "694867",
       "name": "마이노멀 두부면 130G x 12",
       "store": "COSTCO",
@@ -935,6 +1012,17 @@
       "saleStart": "2026/12/07",
       "saleEnd": "2026/12/27",
       "imageVersion": 1789532589193
+    },
+    {
+      "id": "671718",
+      "name": "NEPA KIDS 덕 다운 재킷 130 - 160 ASIAN SIZE",
+      "store": "COSTCO",
+      "normalPrice": 127990,
+      "discountAmount": -28000,
+      "finalPrice": 99990,
+      "saleStart": "2026/12/05",
+      "saleEnd": "2026/12/27",
+      "imageVersion": 1796676818005
     },
     {
       "id": "671922",
@@ -959,6 +1047,28 @@
       "imageVersion": 1796038329394
     },
     {
+      "id": "671681",
+      "name": "FILA 키즈 플리스 풀집 130 - 165 ASIAN SIZE",
+      "store": "COSTCO",
+      "normalPrice": 26990,
+      "discountAmount": -5500,
+      "finalPrice": 21490,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/27",
+      "imageVersion": 1796676829616
+    },
+    {
+      "id": "682248",
+      "name": "BENETTON 키즈 벨로아 크루 120 - 160 ASIAN SIZE",
+      "store": "COSTCO",
+      "normalPrice": 19990,
+      "discountAmount": -5000,
+      "finalPrice": 14990,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/27",
+      "imageVersion": 1796676834315
+    },
+    {
       "id": "667289",
       "name": "HAAGEN-DAZS 크리스피샌드위치 60ML X 8CT",
       "store": "COSTCO",
@@ -979,6 +1089,17 @@
       "saleStart": "2026/11/30",
       "saleEnd": "2026/12/13",
       "imageVersion": 1796038203687
+    },
+    {
+      "id": "682246",
+      "name": "BENETTON 키즈 벨로아 팬츠 120 - 160 ASIAN SIZE",
+      "store": "COSTCO",
+      "normalPrice": 19990,
+      "discountAmount": -5000,
+      "finalPrice": 14990,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/27",
+      "imageVersion": 1796676842010
     },
     {
       "id": "1944314",
