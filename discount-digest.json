@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:09:11.323161+00:00",
+  "generatedAt": "2026-12-08T10:54:14.657561+00:00",
   "items": [
     {
       "id": "674000",
@@ -11,17 +11,6 @@
       "saleStart": "2026/12/07",
       "saleEnd": "2026/12/20",
       "imageVersion": 1786300361977
-    },
-    {
-      "id": "696933",
-      "name": "라프로익 오크셀렉트 700ML",
-      "store": "COSTCO",
-      "normalPrice": 45990,
-      "discountAmount": -7000,
-      "finalPrice": 38990,
-      "saleStart": "2026/12/05",
-      "saleEnd": "2026/12/07",
-      "imageVersion": 1793105154784
     },
     {
       "id": "677529",
@@ -231,17 +220,6 @@
       "saleStart": "2026/12/07",
       "saleEnd": "2026/12/13",
       "imageVersion": 1796122956117
-    },
-    {
-      "id": "607586",
-      "name": "한우물 새우볶음밥 300G X 7",
-      "store": "COSTCO",
-      "normalPrice": 13390,
-      "discountAmount": -2000,
-      "finalPrice": 11390,
-      "saleStart": "2026/12/01",
-      "saleEnd": "2026/12/07",
-      "imageVersion": 1786300361977
     },
     {
       "id": "660568",
@@ -2543,6 +2521,17 @@
       "imageVersion": 1796677370609
     },
     {
+      "id": "699039",
+      "name": "치즈베이글8CT WATER BOILED BAGEL SINGLE 8-PACK",
+      "store": "COSTCO",
+      "normalPrice": 6490,
+      "discountAmount": -2000,
+      "finalPrice": 4490,
+      "saleStart": "2026/12/03",
+      "saleEnd": "2026/12/09",
+      "imageVersion": 1796726525951
+    },
+    {
       "id": "601989",
       "name": "YANTAIGUNIANG 연태고량주 250ML X 2병",
       "store": "COSTCO",
@@ -2664,6 +2653,17 @@
       "imageVersion": 1796122971626
     },
     {
+      "id": "699038",
+      "name": "플레인베이글8CT WATER BOILED BAGEL SINGLE 8-PACK",
+      "store": "COSTCO",
+      "normalPrice": 6490,
+      "discountAmount": -2000,
+      "finalPrice": 4490,
+      "saleStart": "2026/12/03",
+      "saleEnd": "2026/12/09",
+      "imageVersion": 1796726534322
+    },
+    {
       "id": "607585",
       "name": "오뚜기 유기농 낫또 (50GX3)X4",
       "store": "COSTCO",
@@ -2706,6 +2706,28 @@
       "saleStart": "2026/11/30",
       "saleEnd": "2026/12/13",
       "imageVersion": 1786300361977
+    },
+    {
+      "id": "696641",
+      "name": "포르투갈타르트 16CT/PACK",
+      "store": "COSTCO",
+      "normalPrice": 10990,
+      "discountAmount": -1500,
+      "finalPrice": 9490,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/13",
+      "imageVersion": 1796726540062
+    },
+    {
+      "id": "697533",
+      "name": "백제 황금해물 누룽지탕 101.5G X 6",
+      "store": "COSTCO",
+      "normalPrice": 13990,
+      "discountAmount": -2000,
+      "finalPrice": 11990,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/13",
+      "imageVersion": 1796726972480
     },
     {
       "id": "617031",
@@ -2752,6 +2774,17 @@
       "imageVersion": 1796123001515
     },
     {
+      "id": "1478520",
+      "name": "PRANA 유기농오버나이트 치아앤오트800G",
+      "store": "COSTCO",
+      "normalPrice": 11490,
+      "discountAmount": -1500,
+      "finalPrice": 9990,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/13",
+      "imageVersion": 1796726947243
+    },
+    {
       "id": "692144",
       "name": "JUICY COUTURE 여성 다운 베스트 S/M,M/L ASIAN SIZE",
       "store": "COSTCO",
@@ -2761,6 +2794,17 @@
       "saleStart": "2026/11/25",
       "saleEnd": "2026/12/27",
       "imageVersion": 1796123004462
+    },
+    {
+      "id": "1949520",
+      "name": "TRIKO 우베크런치롤 1KG",
+      "store": "COSTCO",
+      "normalPrice": 15990,
+      "discountAmount": -2400,
+      "finalPrice": 13590,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/13",
+      "imageVersion": 1796726961710
     },
     {
       "id": "631830",
@@ -2805,6 +2849,28 @@
       "saleStart": "2026/11/30",
       "saleEnd": "2026/12/13",
       "imageVersion": 1786300361977
+    },
+    {
+      "id": "648864",
+      "name": "SWEETORY 자일리톨 껌 450G / 150G X 3",
+      "store": "COSTCO",
+      "normalPrice": 10490,
+      "discountAmount": -2000,
+      "finalPrice": 8490,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/13",
+      "imageVersion": 1796726966185
+    },
+    {
+      "id": "695087",
+      "name": "TERAROSA 디카페인 드립백 10G X 33",
+      "store": "COSTCO",
+      "normalPrice": 32990,
+      "discountAmount": -4500,
+      "finalPrice": 28490,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/13",
+      "imageVersion": 1796726988682
     },
     {
       "id": "539966",
@@ -2873,6 +2939,17 @@
       "imageVersion": 1796123036886
     },
     {
+      "id": "694368",
+      "name": "DORLY 베트남쌀국수 61G X 12 (소고기맛)",
+      "store": "COSTCO",
+      "normalPrice": 11990,
+      "discountAmount": -2000,
+      "finalPrice": 9990,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/13",
+      "imageVersion": 1796726978791
+    },
+    {
       "id": "639400",
       "name": "한성기업 크래미 300G X 3",
       "store": "COSTCO",
@@ -2882,6 +2959,17 @@
       "saleStart": "2026/12/03",
       "saleEnd": "2026/12/09",
       "imageVersion": 1786300361977
+    },
+    {
+      "id": "694910",
+      "name": "또깟 데 라라 엠포르다 750ML",
+      "store": "COSTCO",
+      "normalPrice": 24990,
+      "discountAmount": -9000,
+      "finalPrice": 15990,
+      "saleStart": "2026/12/06",
+      "saleEnd": "2026/12/26",
+      "imageVersion": 1796727111962
     },
     {
       "id": "650793",
@@ -2928,6 +3016,17 @@
       "imageVersion": 1787058348779
     },
     {
+      "id": "618376",
+      "name": "ALMITO 체리페퍼 930G 원산지그리스",
+      "store": "COSTCO",
+      "normalPrice": 19990,
+      "discountAmount": -4000,
+      "finalPrice": 15990,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/13",
+      "imageVersion": 1796727008425
+    },
+    {
       "id": "650510",
       "name": "센트룸 멀티비타민구미 130구미",
       "store": "COSTCO",
@@ -2959,6 +3058,17 @@
       "saleStart": "2026/12/07",
       "saleEnd": "2026/12/20",
       "imageVersion": 1786300361977
+    },
+    {
+      "id": "1584193",
+      "name": "HOUSE&HOME 인조 퍼 쿠션 50X50CM",
+      "store": "COSTCO",
+      "normalPrice": 15490,
+      "discountAmount": -3000,
+      "finalPrice": 12490,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/20",
+      "imageVersion": 1796727019904
     },
     {
       "id": "705148",
@@ -3027,6 +3137,17 @@
       "imageVersion": 1786300361977
     },
     {
+      "id": "694341",
+      "name": "LEGO CLASSIC 크리에이티브 조립 가방#10713",
+      "store": "COSTCO",
+      "normalPrice": 26990,
+      "discountAmount": -5500,
+      "finalPrice": 21490,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2026/12/20",
+      "imageVersion": 1796727047507
+    },
+    {
       "id": "645807",
       "name": "동원천지인 홍삼정골드8.0 240G",
       "store": "COSTCO",
@@ -3049,6 +3170,28 @@
       "imageVersion": 1786432491620
     },
     {
+      "id": "699112",
+      "name": "엠즈베이커즈 크레이프 바움 쿠키앤크림 1KG",
+      "store": "COSTCO",
+      "normalPrice": 18990,
+      "discountAmount": -3800,
+      "finalPrice": 15190,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/13",
+      "imageVersion": 1796727120299
+    },
+    {
+      "id": "1503386",
+      "name": "KIRKLAND SIGNATURE 아이스크림 바 91.6ML X 18개",
+      "store": "COSTCO",
+      "normalPrice": 18990,
+      "discountAmount": -3500,
+      "finalPrice": 15490,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/27",
+      "imageVersion": 1796727170117
+    },
+    {
       "id": "663973",
       "name": "신화에프에스 갓 튀김 어포 400G",
       "store": "COSTCO",
@@ -3058,6 +3201,17 @@
       "saleStart": "2026/12/07",
       "saleEnd": "2026/12/13",
       "imageVersion": 1786300361977
+    },
+    {
+      "id": "698485",
+      "name": "CHATEAU FOUGERES 브리오슈 트리 260G",
+      "store": "COSTCO",
+      "normalPrice": 12990,
+      "discountAmount": -2500,
+      "finalPrice": 10490,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/13",
+      "imageVersion": 1796727142211
     },
     {
       "id": "710000",
@@ -3104,6 +3258,17 @@
       "imageVersion": 1786300361977
     },
     {
+      "id": "698864",
+      "name": "고메 일품탕수육 900G",
+      "store": "COSTCO",
+      "normalPrice": 15990,
+      "discountAmount": -2500,
+      "finalPrice": 13490,
+      "saleStart": "2026/12/04",
+      "saleEnd": "2026/12/13",
+      "imageVersion": 1796727199276
+    },
+    {
       "id": "670174",
       "name": "그레인온 카무트 효소 3G X 60포",
       "store": "COSTCO",
@@ -3124,6 +3289,17 @@
       "saleStart": "2026/11/23",
       "saleEnd": "2026/12/13",
       "imageVersion": 1795463791092
+    },
+    {
+      "id": "602311",
+      "name": "빌라 욜란다 무스카토 다스티 750ML",
+      "store": "COSTCO",
+      "normalPrice": 16590,
+      "discountAmount": -3600,
+      "finalPrice": 12990,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/13",
+      "imageVersion": 1796727221298
     },
     {
       "id": "668423",
@@ -3399,17 +3575,6 @@
       "saleStart": "2026/12/07",
       "saleEnd": "2026/12/20",
       "imageVersion": 1788351593034
-    },
-    {
-      "id": "1929769",
-      "name": "구이 구이 트로피카나 슬라임 세트",
-      "store": "COSTCO",
-      "normalPrice": 68990,
-      "discountAmount": -15000,
-      "finalPrice": 53990,
-      "saleStart": "2026/11/14",
-      "saleEnd": "2026/12/07",
-      "imageVersion": 1790599351408
     },
     {
       "id": "690456",
