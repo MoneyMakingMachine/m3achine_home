@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:54:14.657561+00:00",
+  "generatedAt": "2026-12-08T11:09:18.393169+00:00",
   "items": [
     {
       "id": "674000",
@@ -3335,6 +3335,17 @@
       "imageVersion": 1793706120251
     },
     {
+      "id": "691208",
+      "name": "프리츠 하그 리슬링 750ML",
+      "store": "COSTCO",
+      "normalPrice": 29990,
+      "discountAmount": -6000,
+      "finalPrice": 23990,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/20",
+      "imageVersion": 1796727314347
+    },
+    {
       "id": "680597",
       "name": "HEINEKEN 논알콜릭(ABV 0.03%) 330ML X 12캔",
       "store": "COSTCO",
@@ -3368,6 +3379,17 @@
       "imageVersion": 1791806825408
     },
     {
+      "id": "668350",
+      "name": "덕혼 포스트마크 소노마카운티샤도네이 750ML",
+      "store": "COSTCO",
+      "normalPrice": 23990,
+      "discountAmount": -4000,
+      "finalPrice": 19990,
+      "saleStart": "2026/11/25",
+      "saleEnd": "2026/12/27",
+      "imageVersion": 1796727343652
+    },
+    {
       "id": "653778",
       "name": "YAMAHA 야마하 디지털피아노",
       "store": "COSTCO",
@@ -3399,6 +3421,17 @@
       "saleStart": "2026/12/07",
       "saleEnd": "2026/12/20",
       "imageVersion": 1792443978304
+    },
+    {
+      "id": "787354",
+      "name": "매직캔 매직롤 280 리필 27L X 10개",
+      "store": "COSTCO",
+      "normalPrice": 17990,
+      "discountAmount": -2700,
+      "finalPrice": 15290,
+      "saleStart": "2026/12/07",
+      "saleEnd": "2026/12/20",
+      "imageVersion": 1796727365374
     },
     {
       "id": "692044",
