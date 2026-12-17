@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T12:09:28.917930+00:00",
+  "generatedAt": "2026-12-17T09:54:32.689995+00:00",
   "items": [
     {
       "id": "674000",
@@ -43,17 +43,6 @@
       "finalPrice": 15990,
       "saleStart": "2026/12/14",
       "saleEnd": "2026/12/27",
-      "imageVersion": 1786300361977
-    },
-    {
-      "id": "573693",
-      "name": "THE LAUGHING COW 벨큐브플레인 250GX2 원산지 프랑스",
-      "store": "COSTCO",
-      "normalPrice": 27990,
-      "discountAmount": -4200,
-      "finalPrice": 23790,
-      "saleStart": "2026/12/03",
-      "saleEnd": "2026/12/16",
       "imageVersion": 1786300361977
     },
     {
@@ -561,17 +550,6 @@
       "saleStart": "2026/12/14",
       "saleEnd": "2027/01/10",
       "imageVersion": 1797249334538
-    },
-    {
-      "id": "663486",
-      "name": "리스토란테 모짜렐라 피자 2,130G (355G X 6)",
-      "store": "COSTCO",
-      "normalPrice": 29990,
-      "discountAmount": -4500,
-      "finalPrice": 25490,
-      "saleStart": "2026/12/03",
-      "saleEnd": "2026/12/16",
-      "imageVersion": 1786181789824
     },
     {
       "id": "692330",
@@ -1399,17 +1377,6 @@
       "imageVersion": 1796677090800
     },
     {
-      "id": "675742",
-      "name": "아보카도 (6개) 원산지 : 칠레(CHILE)",
-      "store": "COSTCO",
-      "normalPrice": 12990,
-      "discountAmount": -2500,
-      "finalPrice": 10490,
-      "saleStart": "2026/12/10",
-      "saleEnd": "2026/12/16",
-      "imageVersion": 1797249878434
-    },
-    {
       "id": "695809",
       "name": "후지 블렌디드 위스키 700ML",
       "store": "COSTCO",
@@ -1553,17 +1520,6 @@
       "imageVersion": 1797249910923
     },
     {
-      "id": "688911",
-      "name": "오마뎅 진짜 부산떡볶이 352G X 5",
-      "store": "COSTCO",
-      "normalPrice": 16790,
-      "discountAmount": -3000,
-      "finalPrice": 13790,
-      "saleStart": "2026/11/30",
-      "saleEnd": "2026/12/14",
-      "imageVersion": 1785502519526
-    },
-    {
       "id": "693725",
       "name": "LABNOSH 랩노쉬 퍼펙트미니 초코 260ML X 24팩",
       "store": "COSTCO",
@@ -1595,17 +1551,6 @@
       "saleStart": "2026/12/14",
       "saleEnd": "2026/12/21",
       "imageVersion": 1797249931075
-    },
-    {
-      "id": "586958",
-      "name": "카프리썬 오렌지망고주스 200ML X 20",
-      "store": "COSTCO",
-      "normalPrice": 11490,
-      "discountAmount": -1600,
-      "finalPrice": 9890,
-      "saleStart": "2026/12/10",
-      "saleEnd": "2026/12/16",
-      "imageVersion": 1786300361977
     },
     {
       "id": "696200",
@@ -1960,17 +1905,6 @@
       "imageVersion": 1786433218079
     },
     {
-      "id": "692290",
-      "name": "KIRKLAND SIGNATURE 냉동 딸기 2.72KG / 6LB",
-      "store": "COSTCO",
-      "normalPrice": 22490,
-      "discountAmount": -3000,
-      "finalPrice": 19490,
-      "saleStart": "2026/12/08",
-      "saleEnd": "2026/12/15",
-      "imageVersion": 1797250042854
-    },
-    {
       "id": "2914943",
       "name": "OMNIHEAT 옴니히트 세라믹 히터 DQ2509R",
       "store": "COSTCO",
@@ -1980,17 +1914,6 @@
       "saleStart": "2026/12/14",
       "saleEnd": "2027/01/03",
       "imageVersion": 1793707142847
-    },
-    {
-      "id": "588139",
-      "name": "SAPPORO 캔맥주 500ML X 6캔",
-      "store": "COSTCO",
-      "normalPrice": 11990,
-      "discountAmount": -1800,
-      "finalPrice": 10190,
-      "saleStart": "2026/11/23",
-      "saleEnd": "2026/12/14",
-      "imageVersion": 1786300361977
     },
     {
       "id": "692691",
@@ -2169,17 +2092,6 @@
       "imageVersion": 1786169748037
     },
     {
-      "id": "694668",
-      "name": "농심 조청 유과 500G",
-      "store": "COSTCO",
-      "normalPrice": 6290,
-      "discountAmount": -1000,
-      "finalPrice": 5290,
-      "saleStart": "2026/12/03",
-      "saleEnd": "2026/12/16",
-      "imageVersion": 1790602196093
-    },
-    {
       "id": "688810",
       "name": "CASS 라이트 330ML X 24 캔",
       "store": "COSTCO",
@@ -2202,17 +2114,6 @@
       "imageVersion": 1786300361977
     },
     {
-      "id": "523006",
-      "name": "농심 올리브 짜파게티 140G X 20",
-      "store": "COSTCO",
-      "normalPrice": 19490,
-      "discountAmount": -2700,
-      "finalPrice": 16790,
-      "saleStart": "2026/12/07",
-      "saleEnd": "2026/12/16",
-      "imageVersion": 1786300361977
-    },
-    {
       "id": "510987",
       "name": "카사리토 모스카토 다스티 750ML",
       "store": "COSTCO",
@@ -2222,17 +2123,6 @@
       "saleStart": "2026/12/07",
       "saleEnd": "2026/12/27",
       "imageVersion": 1786300361977
-    },
-    {
-      "id": "694779",
-      "name": "스테비아 토마토 1KG 원산지 : 국내산",
-      "store": "COSTCO",
-      "normalPrice": 8990,
-      "discountAmount": -2500,
-      "finalPrice": 6490,
-      "saleStart": "2026/12/14",
-      "saleEnd": "2026/12/16",
-      "imageVersion": 1796677370609
     },
     {
       "id": "516641",
@@ -3687,17 +3577,6 @@
       "imageVersion": 1786300361977
     },
     {
-      "id": "676150",
-      "name": "보노 바질크림 스프 17G X 18",
-      "store": "COSTCO",
-      "normalPrice": 18990,
-      "discountAmount": -3300,
-      "finalPrice": 15690,
-      "saleStart": "2026/11/30",
-      "saleEnd": "2026/12/16",
-      "imageVersion": 1786300361977
-    },
-    {
       "id": "680057",
       "name": "고메 베이컨트러플파스타 251.8G X 6",
       "store": "COSTCO",
@@ -3849,28 +3728,6 @@
       "finalPrice": 24990,
       "saleStart": "2026/12/11",
       "saleEnd": "2026/12/20",
-      "imageVersion": 1786300361977
-    },
-    {
-      "id": "612001",
-      "name": "농심 안성탕면 125G X 20",
-      "store": "COSTCO",
-      "normalPrice": 13490,
-      "discountAmount": -1700,
-      "finalPrice": 11790,
-      "saleStart": "2026/12/07",
-      "saleEnd": "2026/12/16",
-      "imageVersion": 1786300361977
-    },
-    {
-      "id": "651510",
-      "name": "보노 옥수수알 콘스프 21G X 18",
-      "store": "COSTCO",
-      "normalPrice": 18790,
-      "discountAmount": -4100,
-      "finalPrice": 14690,
-      "saleStart": "2026/11/30",
-      "saleEnd": "2026/12/16",
       "imageVersion": 1786300361977
     },
     {
@@ -5227,17 +5084,6 @@
       "imageVersion": 1786300361977
     },
     {
-      "id": "513710",
-      "name": "농심 육개장 사발면 86G X 24",
-      "store": "COSTCO",
-      "normalPrice": 21790,
-      "discountAmount": -2900,
-      "finalPrice": 18890,
-      "saleStart": "2026/12/07",
-      "saleEnd": "2026/12/16",
-      "imageVersion": 1786300361977
-    },
-    {
       "id": "660439",
       "name": "SAFELIFE세이프라이프 소화기 Z07 자동차/캠핑/가정",
       "store": "COSTCO",
@@ -5315,17 +5161,6 @@
       "imageVersion": 1786434791972
     },
     {
-      "id": "648715",
-      "name": "DELMONTE 허니글로우파인애플 1개,필리핀",
-      "store": "COSTCO",
-      "normalPrice": 7290,
-      "discountAmount": -1300,
-      "finalPrice": 5990,
-      "saleStart": "2026/12/09",
-      "saleEnd": "2026/12/15",
-      "imageVersion": 1796677367438
-    },
-    {
       "id": "687443",
       "name": "무농약 버터헤드레터스4입 원산지 : 국내산",
       "store": "COSTCO",
@@ -5368,17 +5203,6 @@
       "saleStart": "2026/12/14",
       "saleEnd": "2026/12/20",
       "imageVersion": 1790079328591
-    },
-    {
-      "id": "637021",
-      "name": "CADINA 크리스피 프라이스 600G / 60G X 10",
-      "store": "COSTCO",
-      "normalPrice": 16990,
-      "discountAmount": -3000,
-      "finalPrice": 13990,
-      "saleStart": "2026/12/09",
-      "saleEnd": "2026/12/15",
-      "imageVersion": 1788349489976
     },
     {
       "id": "681445",
@@ -5433,17 +5257,6 @@
       "finalPrice": 26390,
       "saleStart": "2026/12/14",
       "saleEnd": "2026/12/27",
-      "imageVersion": 1786300361977
-    },
-    {
-      "id": "650019",
-      "name": "농심 김치 사발면 86G X 24",
-      "store": "COSTCO",
-      "normalPrice": 21790,
-      "discountAmount": -2900,
-      "finalPrice": 18890,
-      "saleStart": "2026/12/07",
-      "saleEnd": "2026/12/16",
       "imageVersion": 1786300361977
     },
     {
