@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T19:54:42.495296+00:00",
+  "generatedAt": "2026-12-21T20:09:45.925408+00:00",
   "items": [
     {
       "id": "696616",
@@ -3731,6 +3731,17 @@
       "imageVersion": 1786300361977
     },
     {
+      "id": "698241",
+      "name": "프렌치카페 아라비카 블랙커피 340G",
+      "store": "COSTCO",
+      "normalPrice": 17990,
+      "discountAmount": -3600,
+      "finalPrice": 14390,
+      "saleStart": "2026/12/21",
+      "saleEnd": "2027/01/17",
+      "imageVersion": 1797882912386
+    },
+    {
       "id": "512893",
       "name": "KAO 카오 식물성 화이트 솝 비누 12개",
       "store": "COSTCO",
@@ -3786,6 +3797,17 @@
       "imageVersion": 1785062352695
     },
     {
+      "id": "652541",
+      "name": "EMMI 이탈리안티라미수컵 85GX6원산지이탈리아",
+      "store": "COSTCO",
+      "normalPrice": 18790,
+      "discountAmount": -3800,
+      "finalPrice": 14990,
+      "saleStart": "2026/12/21",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1797882921547
+    },
+    {
       "id": "698040",
       "name": "덴프스 덴마크유산균이야기+ 170MG X 50캡슐",
       "store": "COSTCO",
@@ -3795,6 +3817,17 @@
       "saleStart": "2026/12/14",
       "saleEnd": "2026/12/27",
       "imageVersion": 1794913937867
+    },
+    {
+      "id": "694795",
+      "name": "인생우거지 순살감자탕 1.2KG X 2EA(4인분)",
+      "store": "COSTCO",
+      "normalPrice": 19990,
+      "discountAmount": -4000,
+      "finalPrice": 15990,
+      "saleStart": "2026/12/21",
+      "saleEnd": "2026/12/27",
+      "imageVersion": 1797883056187
     },
     {
       "id": "684939",
@@ -3874,6 +3907,17 @@
       "imageVersion": 1791811069550
     },
     {
+      "id": "700072",
+      "name": "테이블마크 사누끼우동면 200G X 10",
+      "store": "COSTCO",
+      "normalPrice": 11990,
+      "discountAmount": -2000,
+      "finalPrice": 9990,
+      "saleStart": "2026/12/21",
+      "saleEnd": "2026/12/27",
+      "imageVersion": 1797883061265
+    },
+    {
       "id": "666891",
       "name": "APRIL AT HOME 모달/극세사 이불 퀸사이즈/200X230CM",
       "store": "COSTCO",
@@ -3940,6 +3984,28 @@
       "imageVersion": 1789528933006
     },
     {
+      "id": "696961",
+      "name": "청정원 떡이쫀득 떡강정 1,140G (6인분)",
+      "store": "COSTCO",
+      "normalPrice": 14990,
+      "discountAmount": -2700,
+      "finalPrice": 12290,
+      "saleStart": "2026/12/21",
+      "saleEnd": "2026/12/27",
+      "imageVersion": 1797883076333
+    },
+    {
+      "id": "697783",
+      "name": "타이거 레몬라들러 330ML X 8캔",
+      "store": "COSTCO",
+      "normalPrice": 10990,
+      "discountAmount": -2000,
+      "finalPrice": 8990,
+      "saleStart": "2026/12/21",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1797883098578
+    },
+    {
       "id": "693721",
       "name": "BRENTWOOD 남성 코듀로이셔츠 S,M,L,XL ASIAN SIZE",
       "store": "COSTCO",
@@ -3949,6 +4015,17 @@
       "saleStart": "2026/12/15",
       "saleEnd": "2027/01/03",
       "imageVersion": 1791806975302
+    },
+    {
+      "id": "577823",
+      "name": "산타 마게리타 피노그리지오 750ML",
+      "store": "COSTCO",
+      "normalPrice": 19990,
+      "discountAmount": -5000,
+      "finalPrice": 14990,
+      "saleStart": "2026/12/18",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1797883128683
     },
     {
       "id": "652151",
@@ -4039,6 +4116,17 @@
       "imageVersion": 1786300361977
     },
     {
+      "id": "696783",
+      "name": "KUZE FUKU & CO. 아마낫토 860G / 430G X 2",
+      "store": "COSTCO",
+      "normalPrice": 17990,
+      "discountAmount": -4000,
+      "finalPrice": 13990,
+      "saleStart": "2026/12/21",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1797883084499
+    },
+    {
       "id": "595043",
       "name": "바슈롬 오큐비전50 PLUS 750MG X 60캡슐",
       "store": "COSTCO",
@@ -4059,6 +4147,17 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/03",
       "imageVersion": 1786300361977
+    },
+    {
+      "id": "670731",
+      "name": "도팡 꼬뜨 뒤론 리저브 루즈 750ML",
+      "store": "COSTCO",
+      "normalPrice": 14990,
+      "discountAmount": -3000,
+      "finalPrice": 11990,
+      "saleStart": "2026/12/21",
+      "saleEnd": "2026/12/27",
+      "imageVersion": 1797883112096
     },
     {
       "id": "598790",
@@ -4149,6 +4248,17 @@
       "imageVersion": 1790600151761
     },
     {
+      "id": "695982",
+      "name": "TAIWAN BEER 대만 망고주 330ML X 6캔",
+      "store": "COSTCO",
+      "normalPrice": 12990,
+      "discountAmount": -3000,
+      "finalPrice": 9990,
+      "saleStart": "2026/12/01",
+      "saleEnd": "2026/12/30",
+      "imageVersion": 1797883091151
+    },
+    {
       "id": "671087",
       "name": "슈가버블 과탄산소다 표백제 7KG",
       "store": "COSTCO",
@@ -4237,6 +4347,17 @@
       "imageVersion": 1786300361977
     },
     {
+      "id": "660419",
+      "name": "GLENFIDDICH 12년 셰리캐스크 700ML",
+      "store": "COSTCO",
+      "normalPrice": 94990,
+      "discountAmount": -25000,
+      "finalPrice": 69990,
+      "saleStart": "2026/12/14",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1797883104960
+    },
+    {
       "id": "696583",
       "name": "REACH 리치 컬러팝스와이드칫솔 10개",
       "store": "COSTCO",
@@ -4246,6 +4367,17 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/17",
       "imageVersion": 1790599578843
+    },
+    {
+      "id": "522858",
+      "name": "에밀리아나아말루나 유기농스파클링 브륏 750ML",
+      "store": "COSTCO",
+      "normalPrice": 18990,
+      "discountAmount": -4000,
+      "finalPrice": 14990,
+      "saleStart": "2026/12/21",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1797883140377
     },
     {
       "id": "687798",
@@ -4279,6 +4411,17 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/03",
       "imageVersion": 1786435018442
+    },
+    {
+      "id": "677847",
+      "name": "필리터리비달 카레토아이스와인 375ML",
+      "store": "COSTCO",
+      "normalPrice": 35990,
+      "discountAmount": -7200,
+      "finalPrice": 28790,
+      "saleStart": "2026/12/21",
+      "saleEnd": "2027/01/17",
+      "imageVersion": 1797883120896
     },
     {
       "id": "691909",
@@ -4378,6 +4521,17 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/03",
       "imageVersion": 1786300361977
+    },
+    {
+      "id": "693999",
+      "name": "MIOVINO 모히토 750ML",
+      "store": "COSTCO",
+      "normalPrice": 12990,
+      "discountAmount": -3000,
+      "finalPrice": 9990,
+      "saleStart": "2026/12/18",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1797883147186
     },
     {
       "id": "694287",
