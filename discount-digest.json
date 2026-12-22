@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:09:45.925408+00:00",
+  "generatedAt": "2026-12-22T11:08:42.833156+00:00",
   "items": [
     {
       "id": "696616",
@@ -1727,17 +1727,6 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/03",
       "imageVersion": 1797852331015
-    },
-    {
-      "id": "704407",
-      "name": "宮 쇠고기 육포 280G",
-      "store": "COSTCO",
-      "normalPrice": 19990,
-      "discountAmount": -3000,
-      "finalPrice": 16990,
-      "saleStart": "2026/12/14",
-      "saleEnd": "2026/12/21",
-      "imageVersion": 1797249931075
     },
     {
       "id": "682132",
