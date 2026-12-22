@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:08:42.833156+00:00",
+  "generatedAt": "2026-12-22T15:08:46.047267+00:00",
   "items": [
     {
       "id": "696616",
@@ -1828,17 +1828,6 @@
       "imageVersion": 1794913912447
     },
     {
-      "id": "670740",
-      "name": "불로초밀감 (2KG) 원산지 : 국내산",
-      "store": "COSTCO",
-      "normalPrice": 24790,
-      "discountAmount": -5000,
-      "finalPrice": 19790,
-      "saleStart": "2026/12/19",
-      "saleEnd": "2026/12/22",
-      "imageVersion": 1796038548710
-    },
-    {
       "id": "333078",
       "name": "FLYING GOOSE 스리라차핫소스 730ML X 2",
       "store": "COSTCO",
@@ -2189,17 +2178,6 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/03",
       "imageVersion": 1786183041679
-    },
-    {
-      "id": "692290",
-      "name": "KIRKLAND SIGNATURE 냉동 딸기 2.72KG / 6LB",
-      "store": "COSTCO",
-      "normalPrice": 22490,
-      "discountAmount": -3000,
-      "finalPrice": 19490,
-      "saleStart": "2026/12/16",
-      "saleEnd": "2026/12/22",
-      "imageVersion": 1797250042854
     },
     {
       "id": "673429",
@@ -5940,17 +5918,6 @@
       "saleStart": "2026/12/07",
       "saleEnd": "2027/01/03",
       "imageVersion": 1793104074976
-    },
-    {
-      "id": "648715",
-      "name": "DELMONTE 허니글로우파인애플 1개,필리핀",
-      "store": "COSTCO",
-      "normalPrice": 7290,
-      "discountAmount": -1300,
-      "finalPrice": 5990,
-      "saleStart": "2026/12/16",
-      "saleEnd": "2026/12/22",
-      "imageVersion": 1796677367438
     },
     {
       "id": "698801",
