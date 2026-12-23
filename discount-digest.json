@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:08:46.047267+00:00",
+  "generatedAt": "2026-12-23T15:08:48.516112+00:00",
   "items": [
     {
       "id": "696616",
@@ -3269,17 +3269,6 @@
       "imageVersion": 1797882190004
     },
     {
-      "id": "669547",
-      "name": "과메기 과메기원산지 : 원양산 1PACK",
-      "store": "COSTCO",
-      "normalPrice": 27990,
-      "discountAmount": -5600,
-      "finalPrice": 22390,
-      "saleStart": "2026/12/17",
-      "saleEnd": "2026/12/23",
-      "imageVersion": 1797882204198
-    },
-    {
       "id": "628923",
       "name": "생물가리비 원산지 : 국산 2KG",
       "store": "COSTCO",
@@ -5469,17 +5458,6 @@
       "imageVersion": 1793104411844
     },
     {
-      "id": "675742",
-      "name": "아보카도 (6개) 원산지 : 칠레(CHILE)",
-      "store": "COSTCO",
-      "normalPrice": 12990,
-      "discountAmount": -2500,
-      "finalPrice": 10490,
-      "saleStart": "2026/12/18",
-      "saleEnd": "2026/12/23",
-      "imageVersion": 1797249878434
-    },
-    {
       "id": "658138",
       "name": "덴마크 유기농 우유 2.3L",
       "store": "COSTCO",
@@ -5577,17 +5555,6 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2026/12/27",
       "imageVersion": 1786300361977
-    },
-    {
-      "id": "690650",
-      "name": "타이벡 밀감 (2.5KG) 원산지 : 국내산",
-      "store": "COSTCO",
-      "normalPrice": 15490,
-      "discountAmount": -2500,
-      "finalPrice": 12990,
-      "saleStart": "2026/12/17",
-      "saleEnd": "2026/12/23",
-      "imageVersion": 1794915084384
     },
     {
       "id": "654776",
