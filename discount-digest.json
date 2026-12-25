@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:08:50.488927+00:00",
+  "generatedAt": "2026-12-25T15:08:52.919313+00:00",
   "items": [
     {
       "id": "696616",
@@ -4908,17 +4908,6 @@
       "imageVersion": 1786300361977
     },
     {
-      "id": "656361",
-      "name": "BBQ 닭강정 1.2KG",
-      "store": "COSTCO",
-      "normalPrice": 16990,
-      "discountAmount": -3000,
-      "finalPrice": 13990,
-      "saleStart": "2026/12/14",
-      "saleEnd": "2026/12/25",
-      "imageVersion": 1786300361977
-    },
-    {
       "id": "652813",
       "name": "페리에주에 그랑브뤼샴페인 750ML",
       "store": "COSTCO",
@@ -5433,17 +5422,6 @@
       "finalPrice": 15390,
       "saleStart": "2026/12/21",
       "saleEnd": "2026/12/30",
-      "imageVersion": 1786300361977
-    },
-    {
-      "id": "622791",
-      "name": "풀무원 직화짜장면 1980G (6인분)",
-      "store": "COSTCO",
-      "normalPrice": 10990,
-      "discountAmount": -2200,
-      "finalPrice": 8790,
-      "saleStart": "2026/12/18",
-      "saleEnd": "2026/12/25",
       "imageVersion": 1786300361977
     },
     {
