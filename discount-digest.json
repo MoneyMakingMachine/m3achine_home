@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:08:52.919313+00:00",
+  "generatedAt": "2026-12-26T15:08:55.341244+00:00",
   "items": [
     {
       "id": "696616",
@@ -3124,17 +3124,6 @@
       "saleStart": "2026/12/15",
       "saleEnd": "2026/12/27",
       "imageVersion": 1786300361977
-    },
-    {
-      "id": "694910",
-      "name": "또깟 데 라라 엠포르다 750ML",
-      "store": "COSTCO",
-      "normalPrice": 24990,
-      "discountAmount": -9000,
-      "finalPrice": 15990,
-      "saleStart": "2026/12/06",
-      "saleEnd": "2026/12/26",
-      "imageVersion": 1796727111962
     },
     {
       "id": "689250",
