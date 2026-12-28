@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-28T11:08:59.020690+00:00",
+  "generatedAt": "2026-12-28T12:09:02.126448+00:00",
   "items": [
+    {
+      "id": "696152",
+      "name": "EMMI 리몬첼로 티라미수 500G 원산지이탈리아",
+      "store": "COSTCO",
+      "normalPrice": 9990,
+      "discountAmount": -2000,
+      "finalPrice": 7990,
+      "saleStart": "2026/11/30",
+      "saleEnd": "2027/01/17",
+      "imageVersion": 1794226392984
+    },
     {
       "id": "696616",
       "name": "브라운 시리즈 9 전기 면도기 스포츠 9350CC",
@@ -35,6 +46,17 @@
       "imageVersion": 1797852001050
     },
     {
+      "id": "666320",
+      "name": "박홍근홈패션 극세사 소파패드 180X60CM",
+      "store": "COSTCO",
+      "normalPrice": 27990,
+      "discountAmount": -6000,
+      "finalPrice": 21990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/17",
+      "imageVersion": 1798458913780
+    },
+    {
       "id": "589845",
       "name": "산테로 피노샤도스푸만테 750ML",
       "store": "COSTCO",
@@ -55,6 +77,17 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/03",
       "imageVersion": 1797852008514
+    },
+    {
+      "id": "693962",
+      "name": "발타 대형 러그 160X230CM",
+      "store": "COSTCO",
+      "normalPrice": 99990,
+      "discountAmount": -20000,
+      "finalPrice": 79990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/17",
+      "imageVersion": 1798458921479
     },
     {
       "id": "682642",
@@ -88,6 +121,17 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/03",
       "imageVersion": 1797852014981
+    },
+    {
+      "id": "693961",
+      "name": "발타 대형 러그 200X290CM",
+      "store": "COSTCO",
+      "normalPrice": 144990,
+      "discountAmount": -30000,
+      "finalPrice": 114990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/17",
+      "imageVersion": 1798458928589
     },
     {
       "id": "661329",
@@ -154,6 +198,28 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/17",
       "imageVersion": 1797852020698
+    },
+    {
+      "id": "1901562",
+      "name": "BERKSHIRE 양면 극세사 담요 152X178CM",
+      "store": "COSTCO",
+      "normalPrice": 23490,
+      "discountAmount": -4500,
+      "finalPrice": 18990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/17",
+      "imageVersion": 1798458934504
+    },
+    {
+      "id": "691101",
+      "name": "인라이프 미니 포켓용 핫팩 45G X 60개",
+      "store": "COSTCO",
+      "normalPrice": 13990,
+      "discountAmount": -3000,
+      "finalPrice": 10990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/10",
+      "imageVersion": 1798458943280
     },
     {
       "id": "680809",
@@ -1639,6 +1705,17 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/03",
       "imageVersion": 1786300361977
+    },
+    {
+      "id": "692355",
+      "name": "한우곰탕",
+      "store": "COSTCO",
+      "normalPrice": 19190,
+      "discountAmount": -3200,
+      "finalPrice": 15990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1793104465137
     },
     {
       "id": "660518",
