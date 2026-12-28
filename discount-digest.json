@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:24:08.577408+00:00",
+  "generatedAt": "2026-12-28T19:39:11.620025+00:00",
   "items": [
     {
       "id": "696152",
@@ -376,6 +376,17 @@
       "imageVersion": 1798485813968
     },
     {
+      "id": "698585",
+      "name": "KODAK 박서 브리프5매 M - XXL",
+      "store": "COSTCO",
+      "normalPrice": 28990,
+      "discountAmount": -6000,
+      "finalPrice": 22990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/17",
+      "imageVersion": 1798485896015
+    },
+    {
       "id": "1042402",
       "name": "TYROLIA 스키 장갑 SIZE M/L/XL아동용",
       "store": "COSTCO",
@@ -387,6 +398,17 @@
       "imageVersion": 1797852039087
     },
     {
+      "id": "692561",
+      "name": "PUMA 성인 방한 내의 여성S-XL/남성M-XXL",
+      "store": "COSTCO",
+      "normalPrice": 24990,
+      "discountAmount": -5000,
+      "finalPrice": 19990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/17",
+      "imageVersion": 1798485900845
+    },
+    {
       "id": "1131157",
       "name": "TYROLIA 스키장갑 SIZE:S-XL성인용",
       "store": "COSTCO",
@@ -396,6 +418,28 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/10",
       "imageVersion": 1797852044233
+    },
+    {
+      "id": "698404",
+      "name": "스테들러 STAEDTLER 문구 세트",
+      "store": "COSTCO",
+      "normalPrice": 19990,
+      "discountAmount": -4000,
+      "finalPrice": 15990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/10",
+      "imageVersion": 1798485946396
+    },
+    {
+      "id": "777469",
+      "name": "호박고구마 (5KG) 원산지 : 국내산",
+      "store": "COSTCO",
+      "normalPrice": 21990,
+      "discountAmount": -4000,
+      "finalPrice": 17990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/10",
+      "imageVersion": 1798486036193
     },
     {
       "id": "670199",
@@ -418,6 +462,17 @@
       "saleStart": "2026/12/14",
       "saleEnd": "2027/01/03",
       "imageVersion": 1787059948850
+    },
+    {
+      "id": "697351",
+      "name": "일동헬스케어 아로골드 더블업 90정",
+      "store": "COSTCO",
+      "normalPrice": 29990,
+      "discountAmount": -6000,
+      "finalPrice": 23990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/10",
+      "imageVersion": 1798485936568
     },
     {
       "id": "692338",
@@ -497,6 +552,17 @@
       "imageVersion": 1786300361977
     },
     {
+      "id": "695410",
+      "name": "LEGO CITY 산악자전거 모험 밴 #60512",
+      "store": "COSTCO",
+      "normalPrice": 28990,
+      "discountAmount": -6000,
+      "finalPrice": 22990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/10",
+      "imageVersion": 1798485958450
+    },
+    {
       "id": "692112",
       "name": "BENETTE 하이넥 울 니트 S,M,L ASIAN SIZE",
       "store": "COSTCO",
@@ -528,6 +594,17 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/17",
       "imageVersion": 1794226304689
+    },
+    {
+      "id": "697756",
+      "name": "스페이스 메이드 버킷 20L, 3개 지름30CM높이36.5CM",
+      "store": "COSTCO",
+      "normalPrice": 18990,
+      "discountAmount": -4000,
+      "finalPrice": 14990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/10",
+      "imageVersion": 1798485980737
     },
     {
       "id": "692503",
@@ -574,6 +651,17 @@
       "imageVersion": 1797852119698
     },
     {
+      "id": "697920",
+      "name": "마리슈타이거 라운드 팟 20CM 유리뚜껑 포함",
+      "store": "COSTCO",
+      "normalPrice": 39990,
+      "discountAmount": -8000,
+      "finalPrice": 31990,
+      "saleStart": "2026/12/23",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1798485990659
+    },
+    {
       "id": "557767",
       "name": "까시제로델디아블로 까베르네쇼비뇽 750ML",
       "store": "COSTCO",
@@ -605,6 +693,17 @@
       "saleStart": "2026/12/28",
       "saleEnd": "2027/01/10",
       "imageVersion": 1785763314287
+    },
+    {
+      "id": "698619",
+      "name": "APPLE IPHONE 18 PROMAX/256GB 블랙, 1인1개",
+      "store": "COSTCO",
+      "normalPrice": 2189990,
+      "discountAmount": -111000,
+      "finalPrice": 2078990,
+      "saleStart": "2026/12/22",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1798486007128
     },
     {
       "id": "692994",
@@ -662,6 +761,17 @@
       "imageVersion": 1788352072540
     },
     {
+      "id": "698622",
+      "name": "APPLE IPHONE 18 PROMAX/512GB 블랙, 1인1개",
+      "store": "COSTCO",
+      "normalPrice": 2489990,
+      "discountAmount": -130000,
+      "finalPrice": 2359990,
+      "saleStart": "2026/12/22",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1798486018003
+    },
+    {
       "id": "692403",
       "name": "PUMA 여성 플리스 팬츠 S,M,L,XL ASIAN SIZE",
       "store": "COSTCO",
@@ -715,6 +825,17 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/17",
       "imageVersion": 1788352058736
+    },
+    {
+      "id": "698620",
+      "name": "APPLE IPHONE 18 PROMAX/256GB 실버, 1인1개",
+      "store": "COSTCO",
+      "normalPrice": 2189990,
+      "discountAmount": -111000,
+      "finalPrice": 2078990,
+      "saleStart": "2026/12/22",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1798486025529
     },
     {
       "id": "7771992",
@@ -827,6 +948,17 @@
       "imageVersion": 1786300361977
     },
     {
+      "id": "695306",
+      "name": "미니사과 (4KG) 원산지 : 국내산",
+      "store": "COSTCO",
+      "normalPrice": 21990,
+      "discountAmount": -3000,
+      "finalPrice": 18990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1798486047955
+    },
+    {
       "id": "682506",
       "name": "GOAL STUDIO 남성 셰르파 재킷 S,M,L,XL ASIAN SIZE",
       "store": "COSTCO",
@@ -869,6 +1001,17 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/03",
       "imageVersion": 1789529344273
+    },
+    {
+      "id": "690686",
+      "name": "루비향 (1.5KG) 원산지 : 국내산",
+      "store": "COSTCO",
+      "normalPrice": 15990,
+      "discountAmount": -2500,
+      "finalPrice": 13490,
+      "saleStart": "2026/12/24",
+      "saleEnd": "2026/12/30",
+      "imageVersion": 1798486054880
     },
     {
       "id": "692547",
@@ -948,6 +1091,17 @@
       "imageVersion": 1789532332998
     },
     {
+      "id": "679112",
+      "name": "머거본 칼몬드 700G / 35G X 20",
+      "store": "COSTCO",
+      "normalPrice": 17990,
+      "discountAmount": -3000,
+      "finalPrice": 14990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1798486060714
+    },
+    {
       "id": "672379",
       "name": "PUMA 남성 스웨트 팬츠 M - XXL ASIAN SIZE",
       "store": "COSTCO",
@@ -968,6 +1122,28 @@
       "saleStart": "2026/12/28",
       "saleEnd": "2027/01/03",
       "imageVersion": 1789532061808
+    },
+    {
+      "id": "650315",
+      "name": "딸기프로마쥬타르트 STRAWBERRY FROMAGE TART",
+      "store": "COSTCO",
+      "normalPrice": 34990,
+      "discountAmount": -5000,
+      "finalPrice": 29990,
+      "saleStart": "2026/12/24",
+      "saleEnd": "2026/12/31",
+      "imageVersion": 1798486090600
+    },
+    {
+      "id": "694098",
+      "name": "EATUS 한입꿀고구마말랭이 80G X 10",
+      "store": "COSTCO",
+      "normalPrice": 19990,
+      "discountAmount": -3000,
+      "finalPrice": 16990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1798486097225
     },
     {
       "id": "695138",
@@ -1003,6 +1179,28 @@
       "imageVersion": 1797249793954
     },
     {
+      "id": "695239",
+      "name": "DINING K 김치토마토 페스토 430G X 2",
+      "store": "COSTCO",
+      "normalPrice": 12990,
+      "discountAmount": -5000,
+      "finalPrice": 7990,
+      "saleStart": "2026/12/22",
+      "saleEnd": "2027/01/17",
+      "imageVersion": 1798486107168
+    },
+    {
+      "id": "701286",
+      "name": "WINDSOR 21년노바 700ML",
+      "store": "COSTCO",
+      "normalPrice": 164990,
+      "discountAmount": -25000,
+      "finalPrice": 139990,
+      "saleStart": "2026/12/23",
+      "saleEnd": "2027/01/24",
+      "imageVersion": 1798486277083
+    },
+    {
       "id": "697980",
       "name": "COLUMBIA 키즈 스키 재킷 130 - 165 ASIAN SIZE",
       "store": "COSTCO",
@@ -1012,6 +1210,17 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/03",
       "imageVersion": 1797852171260
+    },
+    {
+      "id": "699395",
+      "name": "참프레 닭다리 찜닭 950G",
+      "store": "COSTCO",
+      "normalPrice": 12990,
+      "discountAmount": -2000,
+      "finalPrice": 10990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1798486112939
     },
     {
       "id": "1957643",
@@ -1056,6 +1265,17 @@
       "saleStart": "2026/12/01",
       "saleEnd": "2026/12/31",
       "imageVersion": 1789036586820
+    },
+    {
+      "id": "102393",
+      "name": "SWISS MISS 마시멜로코코아 28G X 60",
+      "store": "COSTCO",
+      "normalPrice": 14990,
+      "discountAmount": -3000,
+      "finalPrice": 11990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1798486152205
     },
     {
       "id": "684167",
@@ -1113,6 +1333,17 @@
       "imageVersion": 1790079522592
     },
     {
+      "id": "699404",
+      "name": "PRESIDENT 가염포션버터 10GX100 원산지프랑스",
+      "store": "COSTCO",
+      "normalPrice": 29990,
+      "discountAmount": -6000,
+      "finalPrice": 23990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2026/12/30",
+      "imageVersion": 1798486159739
+    },
+    {
       "id": "652160",
       "name": "SOCKSTOP 여성 울 덧신6족 FREE SIZE",
       "store": "COSTCO",
@@ -1166,6 +1397,28 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/17",
       "imageVersion": 1797852309846
+    },
+    {
+      "id": "678015",
+      "name": "SCOIATTOLO 자이언트 라비올리 480G X 2",
+      "store": "COSTCO",
+      "normalPrice": 17990,
+      "discountAmount": -3500,
+      "finalPrice": 14490,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1798486237399
+    },
+    {
+      "id": "694103",
+      "name": "DON SIMON 토마토 주스 200ML X 24 (착즙)",
+      "store": "COSTCO",
+      "normalPrice": 17990,
+      "discountAmount": -2000,
+      "finalPrice": 15990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1798486254451
     },
     {
       "id": "683498",
@@ -1245,6 +1498,17 @@
       "imageVersion": 1797852331015
     },
     {
+      "id": "537592",
+      "name": "모엣샹동 샴페인 750ML",
+      "store": "COSTCO",
+      "normalPrice": 67990,
+      "discountAmount": -9000,
+      "finalPrice": 58990,
+      "saleStart": "2026/12/16",
+      "saleEnd": "2027/01/07",
+      "imageVersion": 1798486270367
+    },
+    {
       "id": "685457",
       "name": "포크립 돈육원산지 : 프랑스 KG당단가",
       "store": "COSTCO",
@@ -1265,6 +1529,17 @@
       "saleStart": "2026/12/23",
       "saleEnd": "2026/12/30",
       "imageVersion": 1791198308672
+    },
+    {
+      "id": "699791",
+      "name": "킬리카눈 더램브쉬라즈 750ML",
+      "store": "COSTCO",
+      "normalPrice": 18990,
+      "discountAmount": -4000,
+      "finalPrice": 14990,
+      "saleStart": "2026/12/24",
+      "saleEnd": "2027/01/17",
+      "imageVersion": 1798486288719
     },
     {
       "id": "586958",
@@ -1344,6 +1619,17 @@
       "imageVersion": 1797852348744
     },
     {
+      "id": "682528",
+      "name": "CODES COMBINE 남성 라운지 바지 M - XXL ASIAN SIZE",
+      "store": "COSTCO",
+      "normalPrice": 24990,
+      "discountAmount": -5000,
+      "finalPrice": 19990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/17",
+      "imageVersion": 1798486297877
+    },
+    {
       "id": "671490",
       "name": "매일 엔요 280ML X 10",
       "store": "COSTCO",
@@ -1386,6 +1672,17 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/17",
       "imageVersion": 1797852362571
+    },
+    {
+      "id": "642040",
+      "name": "SLOGGI 오가닉팬티 5매 90,95,100 ASIAN SIZE",
+      "store": "COSTCO",
+      "normalPrice": 25990,
+      "discountAmount": -6000,
+      "finalPrice": 19990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/17",
+      "imageVersion": 1798486376649
     },
     {
       "id": "684806",
@@ -1432,6 +1729,17 @@
       "imageVersion": 1797852384716
     },
     {
+      "id": "698623",
+      "name": "APPLE IPHONE 18 PROMAX/512GB 실버, 1인1개",
+      "store": "COSTCO",
+      "normalPrice": 2489990,
+      "discountAmount": -130000,
+      "finalPrice": 2359990,
+      "saleStart": "2026/12/22",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1798486382842
+    },
+    {
       "id": "689440",
       "name": "FRATELLI LONGOBARDI 토마토홀 800G X 4",
       "store": "COSTCO",
@@ -1452,6 +1760,17 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/17",
       "imageVersion": 1797852392003
+    },
+    {
+      "id": "685800",
+      "name": "려강 부추편육 300G X 3",
+      "store": "COSTCO",
+      "normalPrice": 16790,
+      "discountAmount": -3400,
+      "finalPrice": 13390,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/03",
+      "imageVersion": 1798486401066
     },
     {
       "id": "688425",
