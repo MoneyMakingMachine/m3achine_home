@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T12:09:02.126448+00:00",
+  "generatedAt": "2026-12-28T15:09:06.442569+00:00",
   "items": [
     {
       "id": "696152",
@@ -299,17 +299,6 @@
       "imageVersion": 1797852029851
     },
     {
-      "id": "696832",
-      "name": "디사론노 리큐르 700ML",
-      "store": "COSTCO",
-      "normalPrice": 32990,
-      "discountAmount": -7000,
-      "finalPrice": 25990,
-      "saleStart": "2026/12/11",
-      "saleEnd": "2026/12/28",
-      "imageVersion": 1787059791565
-    },
-    {
       "id": "682527",
       "name": "지노마스터 질유산균 170MG X 56캡슐",
       "store": "COSTCO",
@@ -539,17 +528,6 @@
       "saleStart": "2026/12/11",
       "saleEnd": "2027/01/10",
       "imageVersion": 1797852119698
-    },
-    {
-      "id": "651533",
-      "name": "PAULANER 밀맥주 500ML X8캔",
-      "store": "COSTCO",
-      "normalPrice": 14990,
-      "discountAmount": -2500,
-      "finalPrice": 12490,
-      "saleStart": "2026/12/07",
-      "saleEnd": "2026/12/28",
-      "imageVersion": 1785765596905
     },
     {
       "id": "557767",
@@ -2026,17 +2004,6 @@
       "imageVersion": 1791806800098
     },
     {
-      "id": "582828",
-      "name": "JAGER MEISTER 예거마이스터 1L",
-      "store": "COSTCO",
-      "normalPrice": 39990,
-      "discountAmount": -8000,
-      "finalPrice": 31990,
-      "saleStart": "2026/12/11",
-      "saleEnd": "2026/12/28",
-      "imageVersion": 1786300361977
-    },
-    {
       "id": "588083",
       "name": "HEINEKEN 드래프트 케그 5L",
       "store": "COSTCO",
@@ -2045,17 +2012,6 @@
       "finalPrice": 27290,
       "saleStart": "2026/12/01",
       "saleEnd": "2027/01/05",
-      "imageVersion": 1786300361977
-    },
-    {
-      "id": "599299",
-      "name": "TSINGTAO 병맥주 640ML X 6병",
-      "store": "COSTCO",
-      "normalPrice": 14990,
-      "discountAmount": -3000,
-      "finalPrice": 11990,
-      "saleStart": "2026/11/23",
-      "saleEnd": "2026/12/28",
       "imageVersion": 1786300361977
     },
     {
