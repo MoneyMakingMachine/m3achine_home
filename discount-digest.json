@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:09:06.442569+00:00",
+  "generatedAt": "2026-12-28T19:24:08.577408+00:00",
   "items": [
     {
       "id": "696152",
@@ -88,6 +88,17 @@
       "saleStart": "2026/12/28",
       "saleEnd": "2027/01/17",
       "imageVersion": 1798458921479
+    },
+    {
+      "id": "1464338",
+      "name": "NIKE 남성 조거 팬츠 S,M,L,XL US SIZE",
+      "store": "COSTCO",
+      "normalPrice": 64990,
+      "discountAmount": -10000,
+      "finalPrice": 54990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/17",
+      "imageVersion": 1798485794181
     },
     {
       "id": "682642",
@@ -277,6 +288,17 @@
       "imageVersion": 1786437052126
     },
     {
+      "id": "2010486",
+      "name": "VISIT IN NY 여성 집업 가디건 S/M, M/L ASIAN SIZE",
+      "store": "COSTCO",
+      "normalPrice": 34990,
+      "discountAmount": -7000,
+      "finalPrice": 27990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/24",
+      "imageVersion": 1798485679157
+    },
+    {
       "id": "254101",
       "name": "호텔 그랜드 자카드 베개 2P 50X71CM",
       "store": "COSTCO",
@@ -297,6 +319,17 @@
       "saleStart": "2026/12/16",
       "saleEnd": "2027/01/03",
       "imageVersion": 1797852029851
+    },
+    {
+      "id": "1452619",
+      "name": "NIKE 남성긴소매후드티 S,M,L,XL US SIZE",
+      "store": "COSTCO",
+      "normalPrice": 74990,
+      "discountAmount": -12000,
+      "finalPrice": 62990,
+      "saleStart": "2026/12/28",
+      "saleEnd": "2027/01/17",
+      "imageVersion": 1798485705774
     },
     {
       "id": "682527",
@@ -330,6 +363,17 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/03",
       "imageVersion": 1785557636347
+    },
+    {
+      "id": "691437",
+      "name": "CROCS 여성 플랫폼클로그 230 MM SIZE",
+      "store": "COSTCO",
+      "normalPrice": 44970,
+      "discountAmount": -9000,
+      "finalPrice": 35970,
+      "saleStart": "2026/12/23",
+      "saleEnd": "2026/12/31",
+      "imageVersion": 1798485813968
     },
     {
       "id": "1042402",
