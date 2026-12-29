@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:39:11.620025+00:00",
+  "generatedAt": "2026-12-29T15:09:14.553905+00:00",
   "items": [
     {
       "id": "696152",
@@ -5687,17 +5687,6 @@
       "saleStart": "2026/12/28",
       "saleEnd": "2027/01/03",
       "imageVersion": 1792501952688
-    },
-    {
-      "id": "1165366",
-      "name": "BELGIOIOSO 모짜렐라 슬라이스 907G 원산지미국",
-      "store": "COSTCO",
-      "normalPrice": 15490,
-      "discountAmount": -3000,
-      "finalPrice": 12490,
-      "saleStart": "2026/12/28",
-      "saleEnd": "2026/12/29",
-      "imageVersion": 1789533602609
     },
     {
       "id": "607586",
