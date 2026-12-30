@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:09:14.553905+00:00",
+  "generatedAt": "2026-12-30T15:09:17.053327+00:00",
   "items": [
     {
       "id": "696152",
@@ -1003,17 +1003,6 @@
       "imageVersion": 1789529344273
     },
     {
-      "id": "690686",
-      "name": "루비향 (1.5KG) 원산지 : 국내산",
-      "store": "COSTCO",
-      "normalPrice": 15990,
-      "discountAmount": -2500,
-      "finalPrice": 13490,
-      "saleStart": "2026/12/24",
-      "saleEnd": "2026/12/30",
-      "imageVersion": 1798486054880
-    },
-    {
       "id": "692547",
       "name": "GOAL STUDIO 남성 플리스 조거 S,M,L,XL ASIAN SIZE",
       "store": "COSTCO",
@@ -1333,17 +1322,6 @@
       "imageVersion": 1790079522592
     },
     {
-      "id": "699404",
-      "name": "PRESIDENT 가염포션버터 10GX100 원산지프랑스",
-      "store": "COSTCO",
-      "normalPrice": 29990,
-      "discountAmount": -6000,
-      "finalPrice": 23990,
-      "saleStart": "2026/12/28",
-      "saleEnd": "2026/12/30",
-      "imageVersion": 1798486159739
-    },
-    {
       "id": "652160",
       "name": "SOCKSTOP 여성 울 덧신6족 FREE SIZE",
       "store": "COSTCO",
@@ -1520,17 +1498,6 @@
       "imageVersion": 1796038532527
     },
     {
-      "id": "690708",
-      "name": "까르보불닭 봉지면 130G X 16",
-      "store": "COSTCO",
-      "normalPrice": 19990,
-      "discountAmount": -4000,
-      "finalPrice": 15990,
-      "saleStart": "2026/12/23",
-      "saleEnd": "2026/12/30",
-      "imageVersion": 1791198308672
-    },
-    {
       "id": "699791",
       "name": "킬리카눈 더램브쉬라즈 750ML",
       "store": "COSTCO",
@@ -1540,17 +1507,6 @@
       "saleStart": "2026/12/24",
       "saleEnd": "2027/01/17",
       "imageVersion": 1798486288719
-    },
-    {
-      "id": "586958",
-      "name": "카프리썬 오렌지망고주스 200ML X 20",
-      "store": "COSTCO",
-      "normalPrice": 11490,
-      "discountAmount": -1600,
-      "finalPrice": 9890,
-      "saleStart": "2026/12/28",
-      "saleEnd": "2026/12/30",
-      "imageVersion": 1786300361977
     },
     {
       "id": "666360",
@@ -1573,17 +1529,6 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/03",
       "imageVersion": 1785762475068
-    },
-    {
-      "id": "693040",
-      "name": "농심 신라면 블랙 134G X 16",
-      "store": "COSTCO",
-      "normalPrice": 18990,
-      "discountAmount": -4000,
-      "finalPrice": 14990,
-      "saleStart": "2026/12/21",
-      "saleEnd": "2026/12/30",
-      "imageVersion": 1786179768829
     },
     {
       "id": "697248",
@@ -2631,17 +2576,6 @@
       "imageVersion": 1796123025565
     },
     {
-      "id": "638431",
-      "name": "삼양 불닭볶음면 큰컵 105G X 16",
-      "store": "COSTCO",
-      "normalPrice": 18990,
-      "discountAmount": -2000,
-      "finalPrice": 16990,
-      "saleStart": "2026/12/23",
-      "saleEnd": "2026/12/30",
-      "imageVersion": 1786300361977
-    },
-    {
       "id": "699453",
       "name": "LG 오브제 FIT&MAX 냉장고 & 냉동고 387L & 328L",
       "store": "COSTCO",
@@ -3456,17 +3390,6 @@
       "imageVersion": 1790600151761
     },
     {
-      "id": "695982",
-      "name": "TAIWAN BEER 대만 망고주 330ML X 6캔",
-      "store": "COSTCO",
-      "normalPrice": 12990,
-      "discountAmount": -3000,
-      "finalPrice": 9990,
-      "saleStart": "2026/12/01",
-      "saleEnd": "2026/12/30",
-      "imageVersion": 1797883091151
-    },
-    {
       "id": "678979",
       "name": "콴첼 MBP 500MG X 120정",
       "store": "COSTCO",
@@ -4215,17 +4138,6 @@
       "imageVersion": 1786300361977
     },
     {
-      "id": "697246",
-      "name": "아티장 미트라구파스타 1,200G (4인분)",
-      "store": "COSTCO",
-      "normalPrice": 12790,
-      "discountAmount": -3800,
-      "finalPrice": 8990,
-      "saleStart": "2026/12/18",
-      "saleEnd": "2026/12/30",
-      "imageVersion": 1791198608070
-    },
-    {
       "id": "6651001",
       "name": "SLOGGI 브라탑 2매 S,M,L ASIAN SIZE",
       "store": "COSTCO",
@@ -4256,17 +4168,6 @@
       "finalPrice": 27990,
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/03",
-      "imageVersion": 1786300361977
-    },
-    {
-      "id": "598910",
-      "name": "카프리썬 멀티 비타민주스 200ML X 20",
-      "store": "COSTCO",
-      "normalPrice": 12990,
-      "discountAmount": -2500,
-      "finalPrice": 10490,
-      "saleStart": "2026/12/17",
-      "saleEnd": "2026/12/30",
       "imageVersion": 1786300361977
     },
     {
@@ -4402,17 +4303,6 @@
       "imageVersion": 1786300361977
     },
     {
-      "id": "680475",
-      "name": "파워에이드 이온음료 520ML X 20",
-      "store": "COSTCO",
-      "normalPrice": 25790,
-      "discountAmount": -5300,
-      "finalPrice": 20490,
-      "saleStart": "2026/12/19",
-      "saleEnd": "2026/12/30",
-      "imageVersion": 1786300361977
-    },
-    {
       "id": "678014",
       "name": "SCOIATTOLO 페투치네 680G 원산지이탈리아",
       "store": "COSTCO",
@@ -4520,17 +4410,6 @@
       "finalPrice": 26390,
       "saleStart": "2026/12/28",
       "saleEnd": "2027/01/10",
-      "imageVersion": 1786300361977
-    },
-    {
-      "id": "833572",
-      "name": "웰치스 탄산소다 / 포도맛 355ML X 24",
-      "store": "COSTCO",
-      "normalPrice": 17990,
-      "discountAmount": -4000,
-      "finalPrice": 13990,
-      "saleStart": "2026/12/17",
-      "saleEnd": "2026/12/30",
       "imageVersion": 1786300361977
     },
     {
@@ -4765,17 +4644,6 @@
       "imageVersion": 1786300361977
     },
     {
-      "id": "662155",
-      "name": "TWIX 미니스 초콜릿 1400G",
-      "store": "COSTCO",
-      "normalPrice": 26490,
-      "discountAmount": -6000,
-      "finalPrice": 20490,
-      "saleStart": "2026/12/19",
-      "saleEnd": "2026/12/30",
-      "imageVersion": 1786300361977
-    },
-    {
       "id": "654449",
       "name": "하이트진로 블랙보리 340ML X 24",
       "store": "COSTCO",
@@ -4828,17 +4696,6 @@
       "finalPrice": 10990,
       "saleStart": "2026/12/28",
       "saleEnd": "2027/01/03",
-      "imageVersion": 1786300361977
-    },
-    {
-      "id": "612003",
-      "name": "농심 너구리 120G X 20",
-      "store": "COSTCO",
-      "normalPrice": 17590,
-      "discountAmount": -2200,
-      "finalPrice": 15390,
-      "saleStart": "2026/12/21",
-      "saleEnd": "2026/12/30",
       "imageVersion": 1786300361977
     },
     {
@@ -4916,28 +4773,6 @@
       "finalPrice": 8390,
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/03",
-      "imageVersion": 1786300361977
-    },
-    {
-      "id": "630807",
-      "name": "KELLOGG'S' 크랜베리 아몬드 그래놀라 500G X 3",
-      "store": "COSTCO",
-      "normalPrice": 18990,
-      "discountAmount": -4400,
-      "finalPrice": 14590,
-      "saleStart": "2026/12/17",
-      "saleEnd": "2026/12/30",
-      "imageVersion": 1786300361977
-    },
-    {
-      "id": "661290",
-      "name": "SNICKERS 펀 사이즈초콜릿 1360G",
-      "store": "COSTCO",
-      "normalPrice": 22990,
-      "discountAmount": -3000,
-      "finalPrice": 19990,
-      "saleStart": "2026/12/19",
-      "saleEnd": "2026/12/30",
       "imageVersion": 1786300361977
     },
     {
@@ -5081,17 +4916,6 @@
       "finalPrice": 10790,
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/03",
-      "imageVersion": 1786300361977
-    },
-    {
-      "id": "616212",
-      "name": "농심 새우탕/튀김우동 115G X 8 / 111G X 8",
-      "store": "COSTCO",
-      "normalPrice": 18990,
-      "discountAmount": -3200,
-      "finalPrice": 15790,
-      "saleStart": "2026/12/17",
-      "saleEnd": "2026/12/30",
       "imageVersion": 1786300361977
     },
     {
@@ -5546,17 +5370,6 @@
       "imageVersion": 1785502739059
     },
     {
-      "id": "675742",
-      "name": "아보카도 (6개) 원산지 : 칠레(CHILE)",
-      "store": "COSTCO",
-      "normalPrice": 12990,
-      "discountAmount": -2500,
-      "finalPrice": 10490,
-      "saleStart": "2026/12/24",
-      "saleEnd": "2026/12/30",
-      "imageVersion": 1797249878434
-    },
-    {
       "id": "700973",
       "name": "우리향 (1.5KG) 원산지 : 국내산",
       "store": "COSTCO",
@@ -5786,17 +5599,6 @@
       "saleStart": "2026/12/28",
       "saleEnd": "2027/01/31",
       "imageVersion": 1796727343652
-    },
-    {
-      "id": "690498",
-      "name": "무농약 참송이버섯 (250G) 원산지 : 국내산",
-      "store": "COSTCO",
-      "normalPrice": 13490,
-      "discountAmount": -2000,
-      "finalPrice": 11490,
-      "saleStart": "2026/12/25",
-      "saleEnd": "2026/12/30",
-      "imageVersion": 1785503345797
     },
     {
       "id": "577264",
