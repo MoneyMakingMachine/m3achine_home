@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:09:17.053327+00:00",
+  "generatedAt": "2026-12-31T15:09:19.378319+00:00",
   "items": [
     {
       "id": "696152",
@@ -154,17 +154,6 @@
       "saleStart": "2026/12/28",
       "saleEnd": "2027/01/10",
       "imageVersion": 1786300361977
-    },
-    {
-      "id": "671069",
-      "name": "OLITALIA 유기농엑스트라버진 올리브유 1L",
-      "store": "COSTCO",
-      "normalPrice": 19990,
-      "discountAmount": -4000,
-      "finalPrice": 15990,
-      "saleStart": "2026/12/11",
-      "saleEnd": "2026/12/31",
-      "imageVersion": 1789037051353
     },
     {
       "id": "689096",
@@ -363,17 +352,6 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/03",
       "imageVersion": 1785557636347
-    },
-    {
-      "id": "691437",
-      "name": "CROCS 여성 플랫폼클로그 230 MM SIZE",
-      "store": "COSTCO",
-      "normalPrice": 44970,
-      "discountAmount": -9000,
-      "finalPrice": 35970,
-      "saleStart": "2026/12/23",
-      "saleEnd": "2026/12/31",
-      "imageVersion": 1798485813968
     },
     {
       "id": "698585",
@@ -1113,17 +1091,6 @@
       "imageVersion": 1789532061808
     },
     {
-      "id": "650315",
-      "name": "딸기프로마쥬타르트 STRAWBERRY FROMAGE TART",
-      "store": "COSTCO",
-      "normalPrice": 34990,
-      "discountAmount": -5000,
-      "finalPrice": 29990,
-      "saleStart": "2026/12/24",
-      "saleEnd": "2026/12/31",
-      "imageVersion": 1798486090600
-    },
-    {
       "id": "694098",
       "name": "EATUS 한입꿀고구마말랭이 80G X 10",
       "store": "COSTCO",
@@ -1245,17 +1212,6 @@
       "imageVersion": 1797852175384
     },
     {
-      "id": "621310",
-      "name": "샤또 데스끌랑 위스퍼링 엔젤 750ML",
-      "store": "COSTCO",
-      "normalPrice": 30990,
-      "discountAmount": -6000,
-      "finalPrice": 24990,
-      "saleStart": "2026/12/01",
-      "saleEnd": "2026/12/31",
-      "imageVersion": 1789036586820
-    },
-    {
       "id": "102393",
       "name": "SWISS MISS 마시멜로코코아 28G X 60",
       "store": "COSTCO",
@@ -1287,17 +1243,6 @@
       "saleStart": "2026/12/14",
       "saleEnd": "2027/01/10",
       "imageVersion": 1795461884839
-    },
-    {
-      "id": "691891",
-      "name": "LG 그램 북",
-      "store": "COSTCO",
-      "normalPrice": 1299000,
-      "discountAmount": -100000,
-      "finalPrice": 1199000,
-      "saleStart": "2026/12/14",
-      "saleEnd": "2026/12/31",
-      "imageVersion": 1789529661976
     },
     {
       "id": "693306",
@@ -1419,17 +1364,6 @@
       "saleStart": "2026/12/14",
       "saleEnd": "2027/01/03",
       "imageVersion": 1791199741573
-    },
-    {
-      "id": "502103",
-      "name": "HENNESSY 꼬냑 VSOP 700ML",
-      "store": "COSTCO",
-      "normalPrice": 87900,
-      "discountAmount": -12910,
-      "finalPrice": 74990,
-      "saleStart": "2026/12/14",
-      "saleEnd": "2026/12/31",
-      "imageVersion": 1789036520789
     },
     {
       "id": "695842",
@@ -2675,17 +2609,6 @@
       "imageVersion": 1786300361977
     },
     {
-      "id": "655044",
-      "name": "사옹원부침명장 바삭김치전 130G X 10장",
-      "store": "COSTCO",
-      "normalPrice": 13390,
-      "discountAmount": -2000,
-      "finalPrice": 11390,
-      "saleStart": "2026/12/21",
-      "saleEnd": "2026/12/31",
-      "imageVersion": 1786300361977
-    },
-    {
       "id": "697226",
       "name": "BBQ 윙봉파마산갈릭 1050G",
       "store": "COSTCO",
@@ -2860,17 +2783,6 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/17",
       "imageVersion": 1786300361977
-    },
-    {
-      "id": "692044",
-      "name": "MARSHALL 블루투스 헤드폰 메이저 5",
-      "store": "COSTCO",
-      "normalPrice": 159900,
-      "discountAmount": -32000,
-      "finalPrice": 127900,
-      "saleStart": "2026/11/23",
-      "saleEnd": "2026/12/31",
-      "imageVersion": 1795464718279
     },
     {
       "id": "675037",
@@ -3322,17 +3234,6 @@
       "saleStart": "2026/12/28",
       "saleEnd": "2027/01/10",
       "imageVersion": 1786300361977
-    },
-    {
-      "id": "793723",
-      "name": "라브아 퍼퓸방향제 40G X 4 화이트머스크&앰버",
-      "store": "COSTCO",
-      "normalPrice": 17990,
-      "discountAmount": -4000,
-      "finalPrice": 13990,
-      "saleStart": "2026/12/17",
-      "saleEnd": "2026/12/31",
-      "imageVersion": 1791810722328
     },
     {
       "id": "669377",
@@ -4149,17 +4050,6 @@
       "imageVersion": 1786300361977
     },
     {
-      "id": "785447",
-      "name": "라브아 퍼품 실내탈취제 250G X 3",
-      "store": "COSTCO",
-      "normalPrice": 22490,
-      "discountAmount": -4000,
-      "finalPrice": 18490,
-      "saleStart": "2026/12/17",
-      "saleEnd": "2026/12/31",
-      "imageVersion": 1787058754895
-    },
-    {
       "id": "598079",
       "name": "시저 애견사료 / 소고기 100G X 24캔",
       "store": "COSTCO",
@@ -4246,17 +4136,6 @@
       "saleStart": "2026/12/21",
       "saleEnd": "2027/01/17",
       "imageVersion": 1794226267471
-    },
-    {
-      "id": "777003",
-      "name": "KIRKLAND SIGNATURE 자숙새우(50 - 70) 908 G / 2 LBS",
-      "store": "COSTCO",
-      "normalPrice": 25990,
-      "discountAmount": -2000,
-      "finalPrice": 23990,
-      "saleStart": "2026/12/28",
-      "saleEnd": "2026/12/31",
-      "imageVersion": 1793708219628
     },
     {
       "id": "699378",
@@ -4356,17 +4235,6 @@
       "saleStart": "2026/12/28",
       "saleEnd": "2027/01/03",
       "imageVersion": 1786269621898
-    },
-    {
-      "id": "25551",
-      "name": "KIRKLAND SIGNATURE 생새우(21 - 25) 908 G / 2 LBS",
-      "store": "COSTCO",
-      "normalPrice": 24990,
-      "discountAmount": -3000,
-      "finalPrice": 21990,
-      "saleStart": "2026/12/28",
-      "saleEnd": "2026/12/31",
-      "imageVersion": 1786300361977
     },
     {
       "id": "687467",
@@ -5018,17 +4886,6 @@
       "imageVersion": 1786300361977
     },
     {
-      "id": "695937",
-      "name": "LG 그램",
-      "store": "COSTCO",
-      "normalPrice": 2599000,
-      "discountAmount": -350000,
-      "finalPrice": 2249000,
-      "saleStart": "2026/12/14",
-      "saleEnd": "2026/12/31",
-      "imageVersion": 1789529647240
-    },
-    {
       "id": "663577",
       "name": "LOCK&LOCK 락앤락 한끼 밥용기 12P (실리콘뚜껑)",
       "store": "COSTCO",
@@ -5434,17 +5291,6 @@
       "saleStart": "2026/12/28",
       "saleEnd": "2027/01/03",
       "imageVersion": 1786300361977
-    },
-    {
-      "id": "777001",
-      "name": "KIRKLAND SIGNATURE 생새우(50 - 70) 908 G / 2 LBS",
-      "store": "COSTCO",
-      "normalPrice": 21490,
-      "discountAmount": -2500,
-      "finalPrice": 18990,
-      "saleStart": "2026/12/28",
-      "saleEnd": "2026/12/31",
-      "imageVersion": 1791198636769
     },
     {
       "id": "689517",
